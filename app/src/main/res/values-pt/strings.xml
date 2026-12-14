@@ -167,7 +167,6 @@
     <string name="onboarding_body1">Esta aplicação adiciona suporte para funcionalidades específicas dos AirPods ao Android.</string>
     <string name="onboarding_body2">Nem todos os dispositivos Android suportam totalmente as funcionalidades adicionais dos AirPods. O seu sistema operativo requer uma implementação de Bluetooth de Baixo Consumo de Energia que funcione corretamente.</string>
     <string name="onboarding_body3">O CAPod não tem anúncios e não recolhe os seus dados.</string>
-    <string name="onboarding_body4">Pode atualizar para o CAPod Pro para obter funcionalidades adicionais e apoiar o desenvolvimento.</string>
     <string name="app_name">CAPod</string>
     <string name="app_name_upgraded_template">%1$s %2$s</string>
     <string name="general_value_not_available_label">N/D</string>

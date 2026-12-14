@@ -167,7 +167,6 @@
     <string name="onboarding_body1">Бұл қолданба Android жүйесіне AirPods-қа арналған функцияларды қосады.</string>
     <string name="onboarding_body2">Барлық Android құрылғылары AirPods-тың қосымша функцияларын толық қолдай бермейді. Операциялық жүйеңізде Bluetooth Low Energy технологиясы дұрыс жұмыс істеуі керек.</string>
     <string name="onboarding_body3">CAPod-та жарнама жоқ және ол деректеріңізді жинамайды.</string>
-    <string name="onboarding_body4">Қосымша мүмкіндіктер алу және әзірлеуді қолдау үшін CAPod Pro нұсқасына жаңартуға болады.</string>
     <string name="app_name">CAPod</string>
     <string name="app_name_upgraded_template">%1$s %2$s</string>
     <string name="general_value_not_available_label">Жоқ</string>

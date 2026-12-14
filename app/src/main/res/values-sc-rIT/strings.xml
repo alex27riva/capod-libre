@@ -167,7 +167,6 @@
     <string name="onboarding_body1">Custa app agiunghet suportu pro funtziones ispetzìficas de is AirPods a Android.</string>
     <string name="onboarding_body2">No totu is dispositivos Android suportant in prenu is funtziones extra de is AirPods. Su sistema operativu tuo recheret un\'implementatzione Bluetooth-Low-Energy chi funtzionet in manera curreta.</string>
     <string name="onboarding_body3">CAPod no tenet publitzidade e no arregollit is datos tuos.</string>
-    <string name="onboarding_body4">Podes agiornare a CAPod Pro pro otènnere funtziones extra e sustènnere s\'isvilupu.</string>
     <string name="app_name">CAPod</string>
     <string name="app_name_upgraded_template">%1$s %2$s</string>
     <string name="general_value_not_available_label">N/D</string>

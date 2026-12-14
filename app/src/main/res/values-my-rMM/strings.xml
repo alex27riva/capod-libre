@@ -167,7 +167,6 @@
     <string name="onboarding_body1">ဤအက်ပ်သည် Android သို့ AirPod အင်္ဂါရပ်များအတွက် အထောက်အပံ့ကိုထည့်သွင်းသည်။</string>
     <string name="onboarding_body2">Android စက်ပစ္စည်းအားလုံးသည် အပို AirPod အင်္ဂါရပ်များကို အပြည့်အဝမပံ့ပိုးပါ။ သင့်လည်ပတ်မှုစနစ်သည် မှန်ကန်စွာအလုပ်လုပ်သော Bluetooth-Low-Energy အကောင်အထည်ဖော်မှုတစ်ခုလိုအပ်သည်။</string>
     <string name="onboarding_body3">CAPod တွင် ကြော်ငြာများမရှိပါ၊ ၎င်းသည် သင့်ဒေတာကိုမစုဆောင်းပါ။</string>
-    <string name="onboarding_body4">အပိုအင်္ဂါရပ်များရယူရန်နှင့် ဖွံ့ဖြိုးတိုးတက်မှုကိုထောက်ပံ့ရန် သင် CAPod Pro သို့ အဆင့်မြှင့်နိုင်သည်။</string>
     <string name="app_name">CAPod</string>
     <string name="app_name_upgraded_template">%1$s %2$s</string>
     <string name="general_value_not_available_label">N/A</string>

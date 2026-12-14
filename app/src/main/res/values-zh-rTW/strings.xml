@@ -167,7 +167,6 @@
     <string name="onboarding_body1">此應用程式為 Android 新增了對 AirPod 特定功能的支援。</string>
     <string name="onboarding_body2">並非所有 Android 裝置都完全支援額外的 AirPod 功能。您的作業系統需要一個正常運作的藍牙低功耗實作。</string>
     <string name="onboarding_body3">CAPod 沒有廣告，也不會收集您的資料。</string>
-    <string name="onboarding_body4">您可以升級到 CAPod Pro 以獲得額外功能並支援開發。</string>
     <string name="app_name">CAPod</string>
     <string name="app_name_upgraded_template">%1$s %2$s</string>
     <string name="general_value_not_available_label">不適用</string>

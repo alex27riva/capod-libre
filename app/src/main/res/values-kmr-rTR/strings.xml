@@ -167,7 +167,6 @@
     <string name="onboarding_body1">Ev sepan piştgiriyê ji bo taybetmendiyên taybet ên AirPod li Android zêde dike.</string>
     <string name="onboarding_body2">Ne hemî amûrên Android bi tevahî taybetmendiyên zêde yên AirPod piştgirî dikin. Pergala xebitandinê ya we pêkanînek Bluetooth-Kêm-Enerjiyê ya ku rast dixebite hewce dike.</string>
     <string name="onboarding_body3">CAPod reklam tune û daneyên we berhev nake.</string>
-    <string name="onboarding_body4">Hûn dikarin ji bo bidestxistina taybetmendiyên zêde û piştgirîkirina pêşveçûnê nûjen bikin CAPod Pro.</string>
     <string name="app_name">CAPod</string>
     <string name="app_name_upgraded_template">%1$s %2$s</string>
     <string name="general_value_not_available_label">N/A</string>

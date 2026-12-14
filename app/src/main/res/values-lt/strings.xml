@@ -167,7 +167,6 @@
     <string name="onboarding_body1">Ši programa prideda „AirPod\" specifinių funkcijų palaikymą „Android\".</string>
     <string name="onboarding_body2">Ne visi „Android\" įrenginiai visiškai palaiko papildomas „AirPod\" funkcijas. Jūsų operacinei sistemai reikalinga tinkamai veikianti „Bluetooth-Low-Energy\" implementacija.</string>
     <string name="onboarding_body3">CAPod neturi skelbimų ir nerenka jūsų duomenų.</string>
-    <string name="onboarding_body4">Galite naujinti į „CAPod Pro\", kad gautumėte papildomų funkcijų ir palaikytumėte plėtrą.</string>
     <string name="app_name">CAPod</string>
     <string name="app_name_upgraded_template">%1$s %2$s</string>
     <string name="general_value_not_available_label">Nėra</string>

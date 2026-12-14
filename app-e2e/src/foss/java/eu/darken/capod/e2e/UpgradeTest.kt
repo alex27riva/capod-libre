@@ -36,10 +36,7 @@ class UpgradeTest {
         app.await(app.desc("profiles_add_action"))
         app.device.pressBack()
 
-        app.openUpgradeStatus()
-        app.becomeSupporter()
-        app.device.pressBack()
-
+        app.openSettings()
         app.click(app.text("settings_general_label"))
         app.click(app.text("ui_theme_mode_label"))
         app.click(app.text("ui_theme_mode_dark_label"))
@@ -73,11 +70,7 @@ class UpgradeTest {
         app.await(app.desc("profiles_add_action"))
         app.device.pressBack()
 
-        app.openUpgradeStatus()
-        app.await(app.text("upgrade_screen_status_upgraded_title"))
-        app.await(app.formattedText("upgrade_foss_supporter_since"))
-        app.device.pressBack()
-
+        app.openSettings()
         app.click(app.text("settings_general_label"))
         app.await(app.text("ui_theme_mode_dark_label"))
         app.device.pressBack()

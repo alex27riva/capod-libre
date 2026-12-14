@@ -167,7 +167,6 @@
     <string name="onboarding_body1">Nagdaragdag ang app na ito ng suporta para sa mga partikular na feature ng AirPod sa Android.</string>
     <string name="onboarding_body2">Hindi lahat ng Android device ay ganap na sumusuporta sa mga dagdag na feature ng AirPod. Nangangailangan ang iyong operating system ng wastong gumaganang implementasyon ng Bluetooth-Low-Energy.</string>
     <string name="onboarding_body3">Walang mga ad ang CAPod at hindi nangongolekta ng iyong data.</string>
-    <string name="onboarding_body4">Maaari kang mag-upgrade sa CAPod Pro para makakuha ng mga dagdag na feature at suportahan ang development.</string>
     <string name="app_name">CAPod</string>
     <string name="app_name_upgraded_template">%1$s %2$s</string>
     <string name="general_value_not_available_label">Hindi Available</string>

@@ -19,7 +19,6 @@ are code constants, not resources.
 | Test | Flavor | Covers |
 |---|---|---|
 | `GoldenPathTest` | both | Onboarding, granting the dashboard's permissions through its cards and the system dialog, relaunch skips onboarding |
-| `SponsorPitchTest` | foss | The sponsor pitch is reachable from the dashboard, a locked setting and the upgrade status |
 | `UpgradeScreenTest` | gplay | Without a Play Store the upgrade screen reports Play as unavailable and settles on "prices unavailable" |
 | `UpgradeTest` | foss | State set up in an older release survives an in-place upgrade |
 
@@ -58,8 +57,7 @@ ANDROID_SERIAL=emulator-5554 tools/device-test.sh app/build/outputs/apk/foss/bet
 ## Upgrade test
 
 `UpgradeTest.beforeUpgrade` onboards an older build, grants permissions, renames the default profile
-and sets its model, becomes a supporter through the real sponsor flow (the browser opens, the app
-comes back after `SPONSOR_DELAY_MS`), and switches to the dark theme. It then force-stops and
+and sets its model, and switches to the dark theme. It then force-stops and
 relaunches to prove that build saved all of it. `afterUpgrade` expects the same state after the
 current build is installed over it. The Gradle task skips the class, because only
 `tools/upgrade-test.sh` swaps the APK between the phases. When the baseline release already contains
