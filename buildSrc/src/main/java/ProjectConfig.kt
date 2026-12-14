@@ -5,7 +5,11 @@ import java.io.FileInputStream
 import java.util.Properties
 
 open class ProjectConfig {
+    // Kotlin/resource namespace, kept from upstream CAPod so sources need no package rename.
     val packageName = "eu.darken.capod"
+
+    // Installed package id. Differs from upstream's "eu.darken.capod" so both apps can be installed side by side.
+    val applicationId = "io.github.alex27riva.earshot"
     val minSdk = 26
 
     val compileSdk = 36

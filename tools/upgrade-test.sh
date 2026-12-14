@@ -2,7 +2,7 @@
 # Installs an older CAPod build, sets up a user's state through the UI, upgrades that install in
 # place to the current build, and checks the state survived (UpgradeTest in :app-e2e).
 # Both app APKs are re-signed with a throwaway key first, because an in-place install needs matching
-# keys. Wipes eu.darken.capod on the target device, which ANDROID_SERIAL must name.
+# keys. Wipes io.github.alex27riva.earshot on the target device, which ANDROID_SERIAL must name.
 #
 # Usage: tools/upgrade-test.sh <old-app.apk> <new-app.apk> <app-e2e.apk> [old-app-e2e.apk]
 # The optional old-app-e2e.apk is the older build's own :app-e2e APK. beforeUpgrade then runs the
@@ -20,7 +20,7 @@ TEST_APK=$3
 OLD_TEST_APK=${4:-}
 : "${ANDROID_SERIAL:?set ANDROID_SERIAL to an emulator started for this run}"
 
-APP=eu.darken.capod
+APP=io.github.alex27riva.earshot
 TEST_PKG=eu.darken.capod.e2e
 RUNNER=$TEST_PKG/androidx.test.runner.AndroidJUnitRunner
 DEVICE_OUT=/sdcard/Android/media/$TEST_PKG/additional_test_output

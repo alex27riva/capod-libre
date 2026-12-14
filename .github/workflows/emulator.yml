@@ -72,6 +72,11 @@ jobs:
         env: *beta-signing
         run: |
           base=$(git describe --tags --abbrev=0 --match 'v*' HEAD^)
+          # Releases from before the app id change install as a different app, so there is nothing to upgrade.
+          if ! git show "$base:buildSrc/src/main/java/ProjectConfig.kt" | grep -q 'applicationId = "io.github.alex27riva.earshot"'; then
+            echo "$base predates the current app id, skipping the upgrade test"
+            exit 0
+          fi
           echo "Upgrade test starts from $base"
           git worktree add --detach "$RUNNER_TEMP/upgrade-base" "$base"
           cd "$RUNNER_TEMP/upgrade-base"
@@ -103,7 +108,7 @@ jobs:
           script: |
             ./gradlew --continue :app-e2e:connectedFossDebugAndroidTest || touch "$RUNNER_TEMP/device-tests-failed"
             if [ "${{ matrix.api }}" = 36 ]; then ANDROID_SERIAL=emulator-5554 tools/device-test.sh app/build/outputs/apk/foss/beta/app-foss-beta.apk app-e2e/build/outputs/apk/foss/debug/app-e2e-foss-debug.apk foss || touch "$RUNNER_TEMP/device-tests-failed"; fi
-            if [ "${{ matrix.api }}" = 36 ]; then old_e2e="$RUNNER_TEMP/upgrade-base/app-e2e/build/outputs/apk/foss/debug/app-e2e-foss-debug.apk"; [ -f "$old_e2e" ] || old_e2e=; ANDROID_SERIAL=emulator-5554 tools/upgrade-test.sh "$RUNNER_TEMP/upgrade-base/app/build/outputs/apk/foss/beta/app-foss-beta.apk" app/build/outputs/apk/foss/beta/app-foss-beta.apk app-e2e/build/outputs/apk/foss/debug/app-e2e-foss-debug.apk $old_e2e || touch "$RUNNER_TEMP/device-tests-failed"; fi
+            if [ "${{ matrix.api }}" = 36 ] && [ -f "$RUNNER_TEMP/upgrade-base/app/build/outputs/apk/foss/beta/app-foss-beta.apk" ]; then old_e2e="$RUNNER_TEMP/upgrade-base/app-e2e/build/outputs/apk/foss/debug/app-e2e-foss-debug.apk"; [ -f "$old_e2e" ] || old_e2e=; ANDROID_SERIAL=emulator-5554 tools/upgrade-test.sh "$RUNNER_TEMP/upgrade-base/app/build/outputs/apk/foss/beta/app-foss-beta.apk" app/build/outputs/apk/foss/beta/app-foss-beta.apk app-e2e/build/outputs/apk/foss/debug/app-e2e-foss-debug.apk $old_e2e || touch "$RUNNER_TEMP/device-tests-failed"; fi
             test ! -e "$RUNNER_TEMP/device-tests-failed"
 
       - name: Upload device test results

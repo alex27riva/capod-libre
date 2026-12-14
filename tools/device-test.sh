@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Installs an app APK and an :app-e2e APK and runs every test class except UpgradeTest against it.
 # Gradle's connected tasks only test debug builds, so this is how the R8-minified beta builds get
-# tested. Wipes eu.darken.capod on the target device, which ANDROID_SERIAL must name.
+# tested. Wipes io.github.alex27riva.earshot on the target device, which ANDROID_SERIAL must name.
 #
 # Usage: tools/device-test.sh <app.apk> <app-e2e.apk> <name>
 # Results (instrumentation output, failure screenshots) land in app-e2e/build/outputs/beta-tests/<name>.
@@ -19,7 +19,7 @@ esac
 RESULTS=app-e2e/build/outputs/beta-tests/$3
 : "${ANDROID_SERIAL:?set ANDROID_SERIAL to an emulator started for this run}"
 
-APP=eu.darken.capod
+APP=io.github.alex27riva.earshot
 TEST_PKG=eu.darken.capod.e2e
 RUNNER=$TEST_PKG/androidx.test.runner.AndroidJUnitRunner
 DEVICE_OUT=/sdcard/Android/media/$TEST_PKG/additional_test_output

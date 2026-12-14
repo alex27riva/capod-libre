@@ -19,13 +19,13 @@
 
     <string name="general_example_label">E.g.: %s</string>
 
-    <string name="upgrade_capod_label">Upgrade CAPod</string>
+    <string name="upgrade_capod_label">Upgrade Earshot</string>
     <string name="upgrade_capod_description">Get additional features and support the developer.</string>
 
 
 
     <string name="settings_monitor_connected_notification_label">Extra notification</string>
-    <string name="settings_monitor_connected_notification_description">Shows a second notification that only appears while a device is connected. With this on, you can hide the permanent \"No devices\" notification: turn off the \"Device status\" category in Android\'s notification settings for CAPod.</string>
+    <string name="settings_monitor_connected_notification_description">Shows a second notification that only appears while a device is connected. With this on, you can hide the permanent \"No devices\" notification: turn off the \"Device status\" category in Android\'s notification settings for Earshot.</string>
     <string name="settings_keep_notification_after_disconnect_label">Keep notification after disconnect</string>
     <string name="settings_keep_notification_after_disconnect_description">Continue showing the last known battery levels even after your AirPods disconnect</string>
     <string name="settings_monitor_statusbar_battery_label">Battery level in status bar</string>
@@ -38,7 +38,7 @@
     <string name="settings_start_music_on_wear_description">Always tries to play music when you put your pods on, even after a manual pause.</string>
     <string name="settings_eardetection_info_description">If ear detection only works for one pod, this is an Apple limitation. Only the \"primary pod\" (used for microphone) is detected. Configure on Apple devices: Settings → Bluetooth → AirPods → Microphone.</string>
     <string name="settings_autoconnect_label">Auto connect</string>
-    <string name="settings_autoconnect_description">If Android does not automatically connect, we can ask it to. This keeps CAPod monitoring in the background at all times.</string>
+    <string name="settings_autoconnect_description">If Android does not automatically connect, we can ask it to. This keeps Earshot monitoring in the background at all times.</string>
     <string name="settings_autoconnect_info_android12">Auto connect relies on a system feature that Android 12 and newer restricts. It may not work on your device.</string>
     <string name="settings_autoconnect_condition_label">Auto connect condition</string>
     <string name="settings_devices_label">Devices</string>
@@ -118,7 +118,7 @@
     <string name="device_battery_estimate_reset_action">Reset learned data</string>
     <string name="device_battery_estimate_reset_desc">Start over from the rated battery life.</string>
     <string name="device_battery_estimate_reset_confirm_title">Reset learned data?</string>
-    <string name="device_battery_estimate_reset_confirm_message">CAPod will forget this device\'s measured drain, charging speed and listening time, and start over from the rated battery life.</string>
+    <string name="device_battery_estimate_reset_confirm_message">Earshot will forget this device\'s measured drain, charging speed and listening time, and start over from the rated battery life.</string>
     <string name="settings_acknowledgements_label">Acknowledgements</string>
 
 
@@ -169,23 +169,23 @@
     <string name="troubleshooter_title">Troubleshooter</string>
     <string name="troubleshooter_summary">Diagnose and fix Bluetooth connectivity issues.</string>
     <string name="troubleshooter_ble_intro_title">Bluetooth Low Energy Broadcasts</string>
-    <string name="troubleshooter_ble_intro_body1">AirPods (and similar headphones) broadcast status information using a BLE technology called \"advertisements\". Some phones don\'t implement this technology correctly. CAPod can attempt to fix this by trying different compatibility options until data is received. Start music playback on your headphones and place them close to your phone, then start the process.</string>
+    <string name="troubleshooter_ble_intro_body1">AirPods (and similar headphones) broadcast status information using a BLE technology called \"advertisements\". Some phones don\'t implement this technology correctly. Earshot can attempt to fix this by trying different compatibility options until data is received. Start music playback on your headphones and place them close to your phone, then start the process.</string>
     <string name="troubleshooter_ble_intro_start_action">Start troubleshooting</string>
     <string name="troubleshooter_ble_process_title">Troubleshoot in progress</string>
     <string name="troubleshooter_ble_process_subtile">Each step takes 5–10 seconds</string>
     <string name="troubleshooter_ble_result_success_title">Success</string>
-    <string name="troubleshooter_ble_result_success_body">BLE advertisement broadcasts are being received by CAPod.</string>
+    <string name="troubleshooter_ble_result_success_body">BLE advertisement broadcasts are being received by Earshot.</string>
     <string name="troubleshooter_ble_result_failure_title">Unsuccessful</string>
     <string name="troubleshooter_ble_result_failure_phone_body">Your phone didn\'t receive any BLE data at all. You can retry this test in a crowded area to see if data sources (other than your headphones) can be received. No data being received points towards an issue with your phone\'s operating system.</string>
-    <string name="troubleshooter_ble_result_failure_phone_headphones">Your phone received BLE data, but the data does not come from any supported device. Are your headphones powered on? Does CAPod support your headphones?</string>
+    <string name="troubleshooter_ble_result_failure_phone_headphones">Your phone received BLE data, but the data does not come from any supported device. Are your headphones powered on? Does Earshot support your headphones?</string>
 
 
     <string name="onboarding_body1">This app adds support for AirPod specific features to Android.</string>
     <string name="onboarding_body2">Not all Android devices fully support the extra AirPod features. Your operating system requires a correctly working Bluetooth-Low-Energy implementation.</string>
-    <string name="onboarding_body3">CAPod has no ads and does not collect your data.</string>
+    <string name="onboarding_body3">Earshot has no ads and does not collect your data.</string>
 
     <!-- Strings from app-common -->
-    <string name="app_name">CAPod</string>
+    <string name="app_name" translatable="false">Earshot</string>
     <!-- Upgraded app title. %1$s is the app name, %2$s the tier qualifier ("Pro" / "FOSS").
          Reorder or repunctuate for your language; both placeholders must appear exactly once. -->
     <string name="app_name_upgraded_template">%1$s %2$s</string>
@@ -205,10 +205,10 @@
     <string name="overview_monitoring_active_label">Monitoring for devices</string>
     <string name="overview_monitoring_active_description">Make sure your device is nearby and active.</string>
     <string name="overview_monitoring_off_label">Background monitoring is off</string>
-    <string name="overview_monitoring_off_description">No profile has a paired Bluetooth device, so CAPod only updates while the app is open. Select one to enable background monitoring, the ongoing notification and reactions.</string>
+    <string name="overview_monitoring_off_description">No profile has a paired Bluetooth device, so Earshot only updates while the app is open. Select one to enable background monitoring, the ongoing notification and reactions.</string>
     <string name="overview_monitoring_off_action">Select paired device</string>
     <string name="overview_troubleshoot_suggestion_label">Connected, but no data</string>
-    <string name="overview_troubleshoot_suggestion_description">Your device is connected, but CAPod isn\'t receiving any live data from it. Your phone may need a compatibility option — the troubleshooter can try to find one automatically.</string>
+    <string name="overview_troubleshoot_suggestion_description">Your device is connected, but Earshot isn\'t receiving any live data from it. Your phone may need a compatibility option — the troubleshooter can try to find one automatically.</string>
     <string name="overview_troubleshoot_suggestion_action">Run troubleshooter</string>
     <string name="overview_unmatched_devices_label">Unmatched devices</string>
     <plurals name="overview_unmatched_devices_description">
@@ -227,13 +227,13 @@
     <string name="permission_bluetooth_label">Bluetooth</string>
     <string name="permission_bluetooth_description">This app requires the \"Bluetooth\" permission to connect to paired Bluetooth devices.</string>
     <string name="permission_access_fine_location_label">Access fine location</string>
-    <string name="permission_access_fine_location_description">CAPod uses the \"fine location\" permission to receive Bluetooth Low Energy data. Your headphones use Bluetooth Low Energy technology to broadcast their status. This app will NOT use Bluetooth data to determine your location.</string>
+    <string name="permission_access_fine_location_description">Earshot uses the \"fine location\" permission to receive Bluetooth Low Energy data. Your headphones use Bluetooth Low Energy technology to broadcast their status. This app will NOT use Bluetooth data to determine your location.</string>
     <string name="permission_background_location_label">Background location access</string>
-    <string name="permission_background_location_description">CAPod uses \"background location access\" to enable features like \"Show case popup\" and \"Auto connect\" while the app is closed. Background location access allows the app to receive Bluetooth Low Energy data while it is in the background. This app will NOT use Bluetooth data to determine your location.</string>
+    <string name="permission_background_location_description">Earshot uses \"background location access\" to enable features like \"Show case popup\" and \"Auto connect\" while the app is closed. Background location access allows the app to receive Bluetooth Low Energy data while it is in the background. This app will NOT use Bluetooth data to determine your location.</string>
     <string name="permission_ignore_battery_optimizations_label">Disable battery optimizations</string>
     <string name="permission_ignore_battery_optimizations_description">Battery optimizations prevent this app from reliably receiving Bluetooth data while the app is in the background.</string>
     <string name="permission_system_alert_window_label">System Alert Window</string>
-    <string name="permission_system_alert_window_description">Allow CAPod to draw over other apps. Needed for the \"Show case popup\" and \"Show connection popup\" features and to open the voice assistant from a press on your AirPods.</string>
+    <string name="permission_system_alert_window_description">Allow Earshot to draw over other apps. Needed for the \"Show case popup\" and \"Show connection popup\" features and to open the voice assistant from a press on your AirPods.</string>
 
 
     <string name="settings_reaction_autoconnect_whenseen_label">When seen</string>
@@ -307,7 +307,7 @@
     <string name="battery_time_remaining_format_h">%1$dh</string>
     <string name="battery_time_remaining_format_m">%1$dm</string>
     <string name="permission_post_notifications_label">Show notifications</string>
-    <string name="permission_post_notifications_description">"Allow CAPod to show notifications about your AirPods, e.g. their current status while connected."</string>
+    <string name="permission_post_notifications_description">"Allow Earshot to show notifications about your AirPods, e.g. their current status while connected."</string>
     <string name="permission_read_phone_state_label">See incoming calls</string>
     <string name="permission_read_phone_state_description">Head gestures need to know when your phone rings.</string>
     <string name="permission_answer_phone_calls_label">Answer and decline calls</string>
@@ -336,9 +336,9 @@
     <string name="profiles_signal_quality_title">Minimum Signal Quality</string>
     <string name="profiles_signal_quality_description">Only detect devices with signal strength above this threshold. Lower values increase detection range but may cause false positives. Don\'t set this too high - Bluetooth reception is generally poor and varies with distance and obstacles.</string>
     <string name="profiles_identitykey_label">Identity Key</string>
-    <string name="profiles_maindevice_identitykey_explanation">AirPods frequently change their Bluetooth address for privacy. The IRK helps CAPod recognize your device. You need one-time access to a MacBook.</string>
+    <string name="profiles_maindevice_identitykey_explanation">AirPods frequently change their Bluetooth address for privacy. The IRK helps Earshot recognize your device. You need one-time access to a MacBook.</string>
     <string name="profiles_maindevice_encryptionkey_label">Encryption Key</string>
-    <string name="profiles_maindevice_encryptionkey_explanation">AirPods send a status message, part of which is encrypted. The encryption key allows CAPod to decrypt the full message. You need one-time access to a MacBook.</string>
+    <string name="profiles_maindevice_encryptionkey_explanation">AirPods send a status message, part of which is encrypted. The encryption key allows Earshot to decrypt the full message. You need one-time access to a MacBook.</string>
     <string name="profiles_key_invalid_format">Invalid key format</string>
     <string name="profiles_key_expected_format">Expected format: %1$s</string>
     <string name="profiles_key_status_configured">Configured</string>
@@ -459,11 +459,11 @@
     <string name="device_settings_status_directly_connected">Directly connected</string>
     <string name="device_settings_connection_info_cd">Connection details</string>
     <string name="device_settings_connection_title">Connection</string>
-    <string name="device_settings_connection_not_nearby_description">CAPod doesn\'t see this device right now. You can still change Reactions.</string>
+    <string name="device_settings_connection_not_nearby_description">Earshot doesn\'t see this device right now. You can still change Reactions.</string>
     <string name="device_settings_connection_nearby_description">The device is nearby but not connected to this phone.</string>
     <string name="device_settings_connection_connected_description">Connected to this phone.</string>
     <string name="device_settings_connection_connecting_note">Setting up the direct connection…</string>
-    <string name="device_settings_connection_directly_connected_description">CAPod can also change settings directly on the device.</string>
+    <string name="device_settings_connection_directly_connected_description">Earshot can also change settings directly on the device.</string>
     <string name="device_settings_more_settings_title">More device settings</string>
     <string name="device_settings_more_settings_separator">" · "</string>
     <string name="device_settings_more_settings_body">Changing these needs an additional Bluetooth feature.</string>
@@ -549,7 +549,7 @@
     <string name="overview_reactions_hint_body">Auto-play, auto-pause and pop-ups are now configured per device. Tap the settings icon on a card while your headphones are connected.</string>
     <string name="review_app_review_action">Review</string>
     <string name="review_app_dismiss_action">Maybe later</string>
-    <string name="review_app_body">Would you like to leave CAPod a review? ❤️</string>
+    <string name="review_app_body">Would you like to leave Earshot a review? ❤️</string>
 
     <!-- New device settings -->
     <string name="device_settings_microphone_mode_label">Microphone</string>

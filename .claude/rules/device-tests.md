@@ -27,7 +27,7 @@ without a paired device, which keeps background monitoring off; tests rely on th
 dashboard.
 
 `ANDROID_SERIAL` is mandatory: without it `connectedAndroidTest` installs and runs on every attached
-device, and the tests start with `pm clear eu.darken.capod`, which debug builds share with the release
+device, and the tests start with `pm clear io.github.alex27riva.earshot`, which debug builds share with the release
 application id. Gradle also uninstalls the app when the run ends, so its data is lost on any device
 the run reaches. Point it only at an emulator started for the run.
 
