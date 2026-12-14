@@ -4,12 +4,13 @@ Android app that detects and monitors AirPods via Bluetooth LE. Displays battery
 
 ## Project Structure
 
-App module `app/` with multiple source sets (`main`, `foss`, `gplay`, `debug`, `test`, `testFoss`, `testGplay`, `screenshotTest`). A previous `app-common/` module was merged into `app/`. `app-e2e/` is a test-only module holding the emulator tests.
+App module `app/` with multiple source sets (`main`, `foss`, `debug`, `test`, `testFoss`, `screenshotTest`). A previous `app-common/` module was merged into `app/`. `app-e2e/` is a test-only module holding the emulator tests.
 
 ## Build Flavors
 
-- **FOSS** (`foss`): Open-source, no Google Play dependencies
-- **Google Play** (`gplay`): Includes billing client for IAP
+- **FOSS** (`foss`): the only flavor. Open-source, no Google Play dependencies, every Pro feature
+  unlocked (`UpgradeRepoFoss` always reports Pro). The Google Play flavor and its billing code were
+  removed in this fork
 
 Quick build check: `./gradlew assembleFossDebug`
 
@@ -18,9 +19,9 @@ Quick build check: `./gradlew assembleFossDebug`
 | Path | Contains |
 |------|----------|
 | `app/src/main/java/` | Main app source (Compose screens, services, receivers, monitor, bluetooth, models) |
-| `app/src/foss/java/`, `app/src/gplay/java/` | Flavor-specific code (e.g. upgrade/billing) |
+| `app/src/foss/java/` | Flavor-specific code (e.g. the always-Pro upgrade repo) |
 | `app/src/main/res/` | Layouts, drawables, strings |
-| `app/src/test/`, `app/src/testFoss/`, `app/src/testGplay/` | Unit tests (shared + flavor-specific) |
+| `app/src/test/`, `app/src/testFoss/` | Unit tests (shared + flavor-specific) |
 | `app-e2e/`, `tools/device-test.sh`, `tools/upgrade-test.sh` | Emulator UI tests, the runner for minified builds, and the APK upgrade test |
 | `app/build.gradle.kts` | App build config, dependencies, flavors |
 | `app/src/debug/java/.../screenshots/` | Play Store screenshot content composables |
@@ -33,7 +34,7 @@ Quick build check: `./gradlew assembleFossDebug`
 - Always use string resources for user-facing text
 - Check `git log --oneline -20` for commit message style before committing
 - Ordinary unit tests use JUnit 5 + kotest assertions + mockk and extend `testhelpers.BaseTest` — not
-  the Android defaults. `testFossDebugUnitTest` does not run `testGplay` tests
+  the Android defaults
 - Changing a production screen that backs a `@PreviewTest` entry in `PlayStoreScreenshots.kt` means
   regenerating the smoke screenshot set
 
@@ -55,8 +56,8 @@ Loaded on demand, when a matching file is read (`paths:` frontmatter):
 | Rule | Loads for |
 |------|-----------|
 | `.claude/rules/architecture-aap-protocol.md` | `**/aap/**`, conversation reaction |
-| `.claude/rules/code-style.md` | Kotlin/Compose sources in `main/`, `foss/`, `gplay/`, `debug/` |
-| `.claude/rules/testing.md` | `app/src/test/`, `testFoss/`, `testGplay/` |
+| `.claude/rules/code-style.md` | Kotlin/Compose sources in `main/`, `foss/`, `debug/` |
+| `.claude/rules/testing.md` | `app/src/test/`, `testFoss/` |
 | `.claude/rules/device-tests.md` | `app-e2e/`, `tools/*-test.sh`, the emulator workflow |
 | `.claude/rules/localization.md` | `**/res/values/strings.xml` (base locale) |
 | `.claude/rules/screenshots.md` | Screenshot composables, `screenshotTest/`, fastlane scripts |

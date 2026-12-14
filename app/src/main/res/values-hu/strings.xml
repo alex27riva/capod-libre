@@ -20,14 +20,6 @@
     <string name="general_example_label">Pl.: %s</string>
     <string name="upgrade_capod_label">CAPod frissítése</string>
     <string name="upgrade_capod_description">Szerezzen be további funkciókat és támogassa a fejlesztőt.</string>
-    <string name="upgrade_benefit_themes">Téma testreszabás</string>
-    <string name="upgrade_benefit_autoplay">Automatikus lejátszás és szüneteltetés</string>
-    <string name="upgrade_benefit_popups">Felugró ablak tok megnyitásakor és csatlakozáskor</string>
-    <string name="upgrade_benefit_widgets">Kezdőképernyő-widgetek</string>
-    <string name="upgrade_benefit_device_settings">Speciális eszközbeállítások</string>
-    <string name="upgrade_benefit_device_controls">Eszközvezérlők &#8212; zaj, szárak &amp; egyéb</string>
-    <string name="upgrade_benefit_support">Támogasd a fejlesztőt</string>
-    <string name="upgrade_benefit_disclaimer">A funkció elérhetősége a fejhallgatótól és az eszköztől függ.</string>
     <string name="settings_monitor_connected_notification_label">Extra értesítés</string>
     <string name="settings_monitor_connected_notification_description">Egy második értesítést mutat, amely csak akkor jelenik meg, ha egy eszköz csatlakozik. Ha bekapcsolod, elrejtetheted az állandó „Nincsenek eszközök” értesítést: a CAPod alkalmazás Android-értesítési beállításaiban kapcsold ki az „Eszköz állapota” kategóriát.</string>
     <string name="settings_keep_notification_after_disconnect_label">Értesítés megőrzése lecsatlakozás után</string>

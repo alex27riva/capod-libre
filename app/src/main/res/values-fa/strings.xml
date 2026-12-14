@@ -20,14 +20,6 @@
     <string name="general_example_label">مثال: %s</string>
     <string name="upgrade_capod_label">ارتقای CAPod</string>
     <string name="upgrade_capod_description">ویژگی‌های اضافی دریافت کنید و از توسعه‌دهنده حمایت کنید.</string>
-    <string name="upgrade_benefit_themes">سفارشی‌سازی پوسته</string>
-    <string name="upgrade_benefit_autoplay">پخش خودکار و توقف خودکار</string>
-    <string name="upgrade_benefit_popups">پنجره‌ی بازشو هنگام باز کردن جعبه و اتصال</string>
-    <string name="upgrade_benefit_widgets">ابزارک‌های صفحه‌ی اصلی</string>
-    <string name="upgrade_benefit_device_settings">تنظیمات پیشرفته دستگاه</string>
-    <string name="upgrade_benefit_device_controls">کنترل‌های دستگاه — نویز، ساقه و بیشتر</string>
-    <string name="upgrade_benefit_support">حمایت از توسعه‌دهنده</string>
-    <string name="upgrade_benefit_disclaimer">در دسترس بودن ویژگی‌ها به هدفون و دستگاه شما بستگی دارد.</string>
     <string name="settings_monitor_connected_notification_label">اعلان اضافی</string>
     <string name="settings_monitor_connected_notification_description">یک اعلان دوم نشان می‌دهد که فقط زمانی ظاهر می‌شود که دستگاهی متصل باشد. با روشن بودن این گزینه، می‌توانید اعلان دائمی «بدون دستگاه» را پنهان کنید: دسته «وضعیت دستگاه» را در تنظیمات اعلان‌های اندروید برای CAPod خاموش کنید.</string>
     <string name="settings_keep_notification_after_disconnect_label">حفظ اعلان پس از قطع اتصال</string>

@@ -20,14 +20,6 @@
     <string name="general_example_label">उदाहरण: %s</string>
     <string name="upgrade_capod_label">CAPod अपग्रेड गर्नुहोस्</string>
     <string name="upgrade_capod_description">थप सुविधाहरू पाउनुहोस् र विकासकर्तालाई समर्थन गर्नुहोस्।</string>
-    <string name="upgrade_benefit_themes">थिम अनुकूलन</string>
-    <string name="upgrade_benefit_autoplay">स्वत: प्ले र स्वत: पज</string>
-    <string name="upgrade_benefit_popups">केस खोल्दा र जडान हुँदा पपअप</string>
-    <string name="upgrade_benefit_widgets">होम स्क्रिन विजेटहरू</string>
-    <string name="upgrade_benefit_device_settings">उन्नत उपकरण सेटिङहरू</string>
-    <string name="upgrade_benefit_device_controls">उपकरण नियन्त्रणहरू — शोर, स्टेम र थप</string>
-    <string name="upgrade_benefit_support">डेभलपरलाई सहयोग गर्नुहोस्</string>
-    <string name="upgrade_benefit_disclaimer">सुविधाको उपलब्धता तपाईंको हेडफोन र उपकरणमा निर्भर गर्छ।</string>
     <string name="settings_monitor_connected_notification_label">अतिरिक्त सूचना</string>
     <string name="settings_monitor_connected_notification_description">यन्त्र जोडिएको बेला मात्र देखिने दोस्रो सूचना देखाउँछ। यो सक्षम गरेपछि, तपाईं स्थायी \"कुनै यन्त्र छैन\" सूचना लुकाउन सक्नुहुन्छ: Android को सूचना सेटिङमा CAPod को लागि \"यन्त्र स्थिति\" श्रेणी बन्द गर्नुहोस्।</string>
     <string name="settings_keep_notification_after_disconnect_label">विच्छेद पछि सूचना राख्नुहोस्</string>

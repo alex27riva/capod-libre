@@ -20,14 +20,6 @@
     <string name="general_example_label">Np.: %s</string>
     <string name="upgrade_capod_label">Uaktualnij CAPod</string>
     <string name="upgrade_capod_description">Uzyskaj dodatkowe funkcjonalności i wesprzyj autora.</string>
-    <string name="upgrade_benefit_themes">Personalizacja motywu</string>
-    <string name="upgrade_benefit_autoplay">Automatyczne odtwarzanie i automatyczna pauza</string>
-    <string name="upgrade_benefit_popups">Wyskakujące okienko po otwarciu etui i połączeniu</string>
-    <string name="upgrade_benefit_widgets">Widżety ekranu głównego</string>
-    <string name="upgrade_benefit_device_settings">Zaawansowane ustawienia urządzenia</string>
-    <string name="upgrade_benefit_device_controls">Urządzenie kontroluje – hałas, ścieżki dźwiękowe i wiele więcej</string>
-    <string name="upgrade_benefit_support">Wesprzyj programistę</string>
-    <string name="upgrade_benefit_disclaimer">Dostępność funkcji zależy od słuchawek i urządzenia.</string>
     <string name="settings_monitor_connected_notification_label">Dodatkowe powiadomienie</string>
     <string name="settings_monitor_connected_notification_description">Wyświetla drugie powiadomienie, które pojawia się tylko wtedy, gdy urządzenie jest podłączone. Po włączeniu tej opcji możesz ukryć stałe powiadomienie Brak urządzeń: wyłącz kategorię Stan urządzenia w ustawieniach powiadomień Androida dla CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Zachowaj powiadomienie po rozłączeniu</string>

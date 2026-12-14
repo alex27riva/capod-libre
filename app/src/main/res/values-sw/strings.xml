@@ -20,14 +20,6 @@
     <string name="general_example_label">K.m.: %s</string>
     <string name="upgrade_capod_label">Boresha CAPod</string>
     <string name="upgrade_capod_description">Pata vipengele vya ziada na usaidie msanidi programu.</string>
-    <string name="upgrade_benefit_themes">Ubinafsishaji wa mandhari</string>
-    <string name="upgrade_benefit_autoplay">Cheza kiotomatiki &amp; simama kiotomatiki</string>
-    <string name="upgrade_benefit_popups">Dirisha la kuibuka wakati wa kufungua kifuniko &amp; muunganiko</string>
-    <string name="upgrade_benefit_widgets">Wijeti za skrini ya nyumbani</string>
-    <string name="upgrade_benefit_device_settings">Mipangilio ya kifaa ya hali ya juu</string>
-    <string name="upgrade_benefit_device_controls">Vidhibiti vya kifaa &#8212; kelele, mashina &amp; zaidi</string>
-    <string name="upgrade_benefit_support">Msaada wa msanidi programu</string>
-    <string name="upgrade_benefit_disclaimer">Upatikanaji wa kipengele unategemea vichwa vyako vya sauti na kifaa.</string>
     <string name="settings_monitor_connected_notification_label">Arifa ya ziada</string>
     <string name="settings_monitor_connected_notification_description">Inaonyesha arifa ya pili inayoonekana tu wakati kifaa kimeunganishwa. Ukiwasha hii, unaweza kuficha arifa ya kudumu ya \"Hakuna vifaa\": zima jamii ya \"Hali ya kifaa\" katika mipangilio ya arifa za Android kwa CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Weka arifa baada ya kukata muunganisho</string>

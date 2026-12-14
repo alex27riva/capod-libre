@@ -20,14 +20,6 @@
     <string name="general_example_label">எ.கா.: %s</string>
     <string name="upgrade_capod_label">CAPod ஐ மேம்படுத்து</string>
     <string name="upgrade_capod_description">கூடுதல் அம்சங்களைப் பெற்று டெவலப்பரை ஆதரிக்கவும்.</string>
-    <string name="upgrade_benefit_themes">தீம் தனிப்பயனாக்கம்</string>
-    <string name="upgrade_benefit_autoplay">தானியங்கு இயக்கம் மற்றும் தானியங்கு இடைநிறுத்தம்</string>
-    <string name="upgrade_benefit_popups">கேஸ் திறக்கும்போது மற்றும் இணைப்பின்போது பாப்அப்</string>
-    <string name="upgrade_benefit_widgets">முகப்புத் திரை விட்ஜெட்கள்</string>
-    <string name="upgrade_benefit_device_settings">மேம்பட்ட சாதன அமைப்புகள்</string>
-    <string name="upgrade_benefit_device_controls">சாதன கட்டுப்பாடுகள் — இரைச்சல், ஸ்டெம்கள் மற்றும் மேலும்</string>
-    <string name="upgrade_benefit_support">டெவலப்பரை ஆதரிக்கவும்</string>
-    <string name="upgrade_benefit_disclaimer">அம்சங்களின் கிடைக்கும் தன்மை உங்கள் ஹெட்ஃபோன்கள் மற்றும் சாதனத்தை சார்ந்துள்ளது.</string>
     <string name="settings_monitor_connected_notification_label">கூடுதல் அறிவிப்பு</string>
     <string name="settings_monitor_connected_notification_description">சாதனம் இணைக்கப்பட்டுள்ள போது மட்டுமே தோன்றும் இரண்டாவது அறிவிப்பைக் காட்டுகிறது. இதை இயக்கும் போது, \'சாதனங்கள் இல்லை\' என்ற நிரந்தரமான அறிவிப்பை மறைக்கலாம்: CAPod க்கான Android இன் அறிவிப்பு அமைப்புகளில் \'சாதன நிலை\' வகையை முடக்கவும்.</string>
     <string name="settings_keep_notification_after_disconnect_label">துண்டிக்கப்பட்ட பிறகு அறிவிப்பை வைத்திரு</string>

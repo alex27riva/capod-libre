@@ -20,14 +20,6 @@
     <string name="general_example_label">Adib.: %s</string>
     <string name="upgrade_capod_label">Bertsio-berritu CAPod</string>
     <string name="upgrade_capod_description">Lortu ezaugarri gehigarriak eta lagundu garatzaileari.</string>
-    <string name="upgrade_benefit_themes">Gai pertsonalizazioa</string>
-    <string name="upgrade_benefit_autoplay">Erreprodukzio automatikoa eta eten automatikoa</string>
-    <string name="upgrade_benefit_popups">Leiho gainerakorra kutxako irekieran eta konexioan</string>
-    <string name="upgrade_benefit_widgets">Hasierako pantailako widgetak</string>
-    <string name="upgrade_benefit_device_settings">Gailuaren ezarpen aurreratuak</string>
-    <string name="upgrade_benefit_device_controls">Gailuaren kontrolak &#8212; zarata, kaxa-ardatzak eta gehiago</string>
-    <string name="upgrade_benefit_support">Lagundu garatzaileari</string>
-    <string name="upgrade_benefit_disclaimer">Funtzionen erabilgarritasuna entzungailuen eta gailuaren araberakoa da.</string>
     <string name="settings_monitor_connected_notification_label">Jakinarazpen gehigarria</string>
     <string name="settings_monitor_connected_notification_description">Gailu bat konektatuta dagoenean bakarrik agertzen den bigarren jakinarazpen bat erakusten du. Hau aktibatuta, \"Gailurik ez\" jakinarazpen iraunkorra ezkuta dezakezu: desaktibatu \"Gailuaren egoera\" kategoria CAPod-en Androideko jakinarazpen-ezarpenetan.</string>
     <string name="settings_keep_notification_after_disconnect_label">Mantendu jakinarazpena deskonektatu ondoren</string>

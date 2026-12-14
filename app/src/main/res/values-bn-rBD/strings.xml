@@ -20,14 +20,6 @@
     <string name="general_example_label">যেমন: %s</string>
     <string name="upgrade_capod_label">CAPod আপগ্রেড করুন</string>
     <string name="upgrade_capod_description">অতিরিক্ত বৈশিষ্ট্য পান এবং ডেভেলপারকে সমর্থন করুন।</string>
-    <string name="upgrade_benefit_themes">থিম কাস্টমাইজেশন</string>
-    <string name="upgrade_benefit_autoplay">স্বয়ংক্রিয় প্লে এবং স্বয়ংক্রিয় পজ</string>
-    <string name="upgrade_benefit_popups">কেস খোলা ও সংযোগের সময় পপআপ</string>
-    <string name="upgrade_benefit_widgets">হোম স্ক্রিন উইজেট</string>
-    <string name="upgrade_benefit_device_settings">উন্নত ডিভাইস সেটিংস</string>
-    <string name="upgrade_benefit_device_controls">ডিভাইস নিয়ন্ত্রণ &#8212; শব্দ, স্টেম &amp; আরও</string>
-    <string name="upgrade_benefit_support">ডেভেলপারকে সহায়তা করুন</string>
-    <string name="upgrade_benefit_disclaimer">ফিচার প্রাপ্যতা আপনার হেডফোন এবং ডিভাইসের উপর নির্ভর করে।</string>
     <string name="settings_monitor_connected_notification_label">অতিরিক্ত বিজ্ঞপ্তি</string>
     <string name="settings_monitor_connected_notification_description">একটি দ্বিতীয় বিজ্ঞপ্তি দেখায় যা কেবল একটি ডিভাইস সংযুক্ত থাকা অবস্থায় দেখা যায়। এটি চালু থাকলে, আপনি স্থায়ী \"কোনো ডিভাইস নেই\" বিজ্ঞপ্তিটি লুকাতে পারেন: CAPod-এর জন্য Android-এর বিজ্ঞপ্তি সেটিংসে \"ডিভাইস স্ট্যাটাস\" বিভাগটি বন্ধ করুন।</string>
     <string name="settings_keep_notification_after_disconnect_label">সংযোগ বিচ্ছিন্নের পরে বিজ্ঞপ্তি রাখুন</string>

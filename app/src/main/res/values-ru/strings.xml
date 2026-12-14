@@ -20,14 +20,6 @@
     <string name="general_example_label">Например: %s</string>
     <string name="upgrade_capod_label">Улучшить CAPod</string>
     <string name="upgrade_capod_description">Получите дополнительные функции и поддержите разработчика.</string>
-    <string name="upgrade_benefit_themes">Настройка темы</string>
-    <string name="upgrade_benefit_autoplay">Авто-воспроизведение и авто-пауза</string>
-    <string name="upgrade_benefit_popups">Всплывающее окно при открытии чехла и подключении</string>
-    <string name="upgrade_benefit_widgets">Виджеты главного экрана</string>
-    <string name="upgrade_benefit_device_settings">Расширенные настройки устройства</string>
-    <string name="upgrade_benefit_device_controls">Управление устройством — шум, штоки и не только</string>
-    <string name="upgrade_benefit_support">Поддержать разработчика</string>
-    <string name="upgrade_benefit_disclaimer">Доступность функций зависит от Ваших наушников и устройства.</string>
     <string name="settings_monitor_connected_notification_label">Дополнительное уведомление</string>
     <string name="settings_monitor_connected_notification_description">Показывает второе уведомление, которое появляется только когда устройство подключено. Включив эту функцию, Вы сможете скрыть постоянное уведомление «Нет устройств»: отключите категорию «Статус устройства» в настройках уведомлений CAPod в Android.</string>
     <string name="settings_keep_notification_after_disconnect_label">Оставить уведомление после отключения</string>

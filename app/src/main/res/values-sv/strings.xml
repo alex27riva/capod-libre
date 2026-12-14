@@ -20,14 +20,6 @@
     <string name="general_example_label">T.ex.: %s</string>
     <string name="upgrade_capod_label">Uppgradera CAPod</string>
     <string name="upgrade_capod_description">Få ytterligare funktioner och stöd utvecklaren.</string>
-    <string name="upgrade_benefit_themes">Temoanpassning</string>
-    <string name="upgrade_benefit_autoplay">Uppspelning automatiskt &amp; automatisk paus</string>
-    <string name="upgrade_benefit_popups">Popup vid öppning av fodral &amp; anslutning</string>
-    <string name="upgrade_benefit_widgets">Hemskärmswidgetar</string>
-    <string name="upgrade_benefit_device_settings">Avancerade enhetsinställningar</string>
-    <string name="upgrade_benefit_device_controls">Enhetskontroller &#8212; brus, stammar &amp; mer</string>
-    <string name="upgrade_benefit_support">Stöd utvecklaren</string>
-    <string name="upgrade_benefit_disclaimer">Funktionstillgänglighet beror på dina hörlurar och enhet.</string>
     <string name="settings_monitor_connected_notification_label">Extra avisering</string>
     <string name="settings_monitor_connected_notification_description">Visar en andra avisering som bara syns när en enhet är ansluten. Med detta aktiverat kan du dölja den permanenta aviseringen \"Inga enheter\": inaktivera kategorin \"Enhetsstatus\" i Androids aviseringsinställningar för CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Behåll avisering efter frånkoppling</string>

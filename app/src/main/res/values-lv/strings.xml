@@ -20,14 +20,6 @@
     <string name="general_example_label">Piem.: %s</string>
     <string name="upgrade_capod_label">Uzlabot CAPod</string>
     <string name="upgrade_capod_description">Iegūsti papildu iespējas un atbalsti izstrādātāju!</string>
-    <string name="upgrade_benefit_themes">Izskata pielāgošana</string>
-    <string name="upgrade_benefit_autoplay">Automātiska atskaņošana un apturēšana</string>
-    <string name="upgrade_benefit_popups">Uznirstošs logs pēc futrāļa atvēršanas un savienošanās</string>
-    <string name="upgrade_benefit_widgets">Sākuma ekrāna logrīki</string>
-    <string name="upgrade_benefit_device_settings">Papildu ierīces iestatījumi</string>
-    <string name="upgrade_benefit_device_controls">Ierīces vadīklas — troksnis, kātieni un vairāk</string>
-    <string name="upgrade_benefit_support">Izstrādātāja atbalstīšana</string>
-    <string name="upgrade_benefit_disclaimer">Iespēju pieejamība atkarīga no austiņam un ierīces.</string>
     <string name="settings_monitor_connected_notification_label">Papildu paziņojums</string>
     <string name="settings_monitor_connected_notification_description">Parāda otru paziņojumu, kas parādās tikai tad, kad ierīce ir savienota. Ja ieslēgts, vari paslēpt pastāvīgo \"Nav ierīču\" paziņojumu: izslēdz \"Ierīces statusu\" kategoriju CAPod paziņojumu iestatījumos sistēmā Android.</string>
     <string name="settings_keep_notification_after_disconnect_label">Saglabāt paziņojumu pēc atvienošanas</string>

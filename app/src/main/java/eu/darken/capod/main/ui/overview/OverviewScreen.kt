@@ -262,15 +262,6 @@ fun OverviewScreen(
                     // Upgrade/donate button based on type and pro status
                     val info = state.upgradeInfo
                     when {
-                        info.type == UpgradeRepo.Type.GPLAY && !info.isPro -> {
-                            IconButton(onClick = onUpgrade) {
-                                Icon(
-                                    imageVector = Icons.TwoTone.Stars,
-                                    contentDescription = stringResource(R.string.general_upgrade_action),
-                                )
-                            }
-                        }
-
                         info.type == UpgradeRepo.Type.FOSS && !info.isPro -> {
                             IconButton(onClick = onUpgrade) {
                                 Icon(
@@ -563,7 +554,7 @@ private fun OverviewScreenNoProfilesPreview() = PreviewWrapper {
             isBluetoothEnabled = true,
             effectiveMode = MonitorMode.MANUAL,
             profiles = emptyList(),
-            upgradeInfo = MockPodDataProvider.gplayInfo(),
+            upgradeInfo = MockPodDataProvider.fossInfo(),
             showUnmatchedDevices = false,
         ),
         onRequestPermission = {},
@@ -631,7 +622,6 @@ private fun ToolbarTitle(upgradeInfo: UpgradeRepo.Info) {
     // needs a per-type string lookup — only the tint still differs between the two.
     val highlight = when (upgradeInfo.type) {
         UpgradeRepo.Type.FOSS -> colorResource(R.color.brand_secondary)
-        UpgradeRepo.Type.GPLAY -> colorResource(R.color.brand_tertiary)
     }
 
     Text(

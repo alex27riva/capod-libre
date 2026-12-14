@@ -266,7 +266,7 @@ class OverviewViewModelTest : BaseTest() {
                 every { isPro } returns false
                 every { isSettled } returns true
                 every { error } returns null
-                every { type } returns UpgradeRepo.Type.GPLAY
+                every { type } returns UpgradeRepo.Type.FOSS
             }
             val state = OverviewViewModel.State(
                 now = java.time.Instant.now(),
@@ -290,7 +290,7 @@ class OverviewViewModelTest : BaseTest() {
                 every { isPro } returns false
                 every { isSettled } returns true
                 every { error } returns null
-                every { type } returns UpgradeRepo.Type.GPLAY
+                every { type } returns UpgradeRepo.Type.FOSS
             }
             val profiled = PodDevice(profileId = "id-1", ble = mockk(relaxed = true), aap = null)
             val state = OverviewViewModel.State(
@@ -315,7 +315,7 @@ class OverviewViewModelTest : BaseTest() {
                 every { isPro } returns false
                 every { isSettled } returns true
                 every { error } returns null
-                every { type } returns UpgradeRepo.Type.GPLAY
+                every { type } returns UpgradeRepo.Type.FOSS
             }
             val device1 = PodDevice(profileId = "id-1", ble = mockk(relaxed = true), aap = null)
             val device2 = PodDevice(profileId = "id-2", ble = mockk(relaxed = true), aap = null)
@@ -342,7 +342,7 @@ class OverviewViewModelTest : BaseTest() {
                 every { isPro } returns true
                 every { isSettled } returns true
                 every { error } returns null
-                every { type } returns UpgradeRepo.Type.GPLAY
+                every { type } returns UpgradeRepo.Type.FOSS
             }
             val device1 = PodDevice(profileId = "id-1", ble = mockk(relaxed = true), aap = null)
             val device2 = PodDevice(profileId = "id-2", ble = mockk(relaxed = true), aap = null)
@@ -371,7 +371,7 @@ class OverviewViewModelTest : BaseTest() {
                 every { isPro } returns false
                 every { isSettled } returns false
                 every { error } returns null
-                every { type } returns UpgradeRepo.Type.GPLAY
+                every { type } returns UpgradeRepo.Type.FOSS
             }
             val device1 = PodDevice(profileId = "id-1", ble = mockk(relaxed = true), aap = null)
             val device2 = PodDevice(profileId = "id-2", ble = mockk(relaxed = true), aap = null)
@@ -399,7 +399,7 @@ class OverviewViewModelTest : BaseTest() {
                 every { isPro } returns false
                 every { isSettled } returns true
                 every { error } returns IllegalStateException("billing broke")
-                every { type } returns UpgradeRepo.Type.GPLAY
+                every { type } returns UpgradeRepo.Type.FOSS
             }
             val device1 = PodDevice(profileId = "id-1", ble = mockk(relaxed = true), aap = null)
             val device2 = PodDevice(profileId = "id-2", ble = mockk(relaxed = true), aap = null)
@@ -423,7 +423,7 @@ class OverviewViewModelTest : BaseTest() {
             every { isPro } returns pro
             every { isSettled } returns settled
             every { error } returns failure
-            every { type } returns UpgradeRepo.Type.GPLAY
+            every { type } returns UpgradeRepo.Type.FOSS
         }
 
         private fun limitState(
@@ -523,7 +523,7 @@ class OverviewViewModelTest : BaseTest() {
                 every { isPro } returns false
                 every { isSettled } returns true
                 every { error } returns null
-                every { type } returns UpgradeRepo.Type.GPLAY
+                every { type } returns UpgradeRepo.Type.FOSS
             }
             val profiled1 = PodDevice(profileId = "id-1", ble = mockk(relaxed = true), aap = null)
             val profiled2 = PodDevice(profileId = "id-2", ble = mockk(relaxed = true), aap = null)

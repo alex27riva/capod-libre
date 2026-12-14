@@ -53,7 +53,7 @@ class GeneralSettingsViewModelTest : BaseTest() {
             every { it.isPro } returns isPro
             every { it.isSettled } returns isSettled
             every { it.error } returns error
-            every { it.type } returns UpgradeRepo.Type.GPLAY
+            every { it.type } returns UpgradeRepo.Type.FOSS
         }
 
     @BeforeEach

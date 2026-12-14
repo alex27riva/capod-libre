@@ -20,14 +20,6 @@
     <string name="general_example_label">على سبيل المثال: %s</string>
     <string name="upgrade_capod_label">رقِّ كابود</string>
     <string name="upgrade_capod_description">احصل على مزايا إضافيةٍ وادعم المطوّر.</string>
-    <string name="upgrade_benefit_themes">تخصيص السمة</string>
-    <string name="upgrade_benefit_autoplay">التشغيل التلقائي والإيقاف التلقائي</string>
-    <string name="upgrade_benefit_popups">يُرسِل إشعارًا منبثقًا عند فتح الحافظة والاتّصال</string>
-    <string name="upgrade_benefit_widgets">عناصر الشاشة الرئيسة</string>
-    <string name="upgrade_benefit_device_settings">إعدادات الجهاز المتقدّمة</string>
-    <string name="upgrade_benefit_device_controls">عناصر التحكّم في الجهاز &#8212; الضوضاء والسيقان والمزيد</string>
-    <string name="upgrade_benefit_support">يدعم المطوّر</string>
-    <string name="upgrade_benefit_disclaimer">يعتمد توفّر المزايا على سمّاعات الرأس والجهاز المُستخدَم.</string>
     <string name="settings_monitor_connected_notification_label">إشعارٌ إضافي</string>
     <string name="settings_monitor_connected_notification_description">يعرض إشعارًا ثانيًا يظهر فقط عند اتّصال الجهاز. بتفعيل هذا الخيار، يمكنك إخفاء إشعار ”لا توجد أجهزة“ الدائم: أوقف تشغيل فئة ”حالة الجهاز“ في إعدادات إشعارات أندرويد لكابود.</string>
     <string name="settings_keep_notification_after_disconnect_label">أبقِ الإشعار بعد قطع الاتّصال</string>

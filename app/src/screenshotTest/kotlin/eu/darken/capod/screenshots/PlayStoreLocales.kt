@@ -6,7 +6,7 @@ import androidx.compose.ui.tooling.preview.Preview
 /**
  * Placeholder locale set. `fastlane/generate_screenshots.sh` rewrites this file per batch and
  * restores it afterwards, so the committed content only decides what a bare
- * `./gradlew updateGplayDebugScreenshotTest` renders.
+ * `./gradlew updateFossDebugScreenshotTest` renders.
  *
  * [name] is the fastlane metadata directory the copy script sorts the output into.
  */

@@ -20,14 +20,6 @@
     <string name="general_example_label">例如：%s</string>
     <string name="upgrade_capod_label">升級 CAPod</string>
     <string name="upgrade_capod_description">取得附加功能並支持開發人員。</string>
-    <string name="upgrade_benefit_themes">佈景主題自訂</string>
-    <string name="upgrade_benefit_autoplay">自動播放及自動暫停</string>
-    <string name="upgrade_benefit_popups">開啟充電盒及連線時顯示彈出視窗</string>
-    <string name="upgrade_benefit_widgets">主畫面小工具</string>
-    <string name="upgrade_benefit_device_settings">進階裝置設定</string>
-    <string name="upgrade_benefit_device_controls">裝置控制 — 噪音、桿及更多</string>
-    <string name="upgrade_benefit_support">支持開發者</string>
-    <string name="upgrade_benefit_disclaimer">功能可用性取決於您的耳機和裝置。</string>
     <string name="settings_monitor_connected_notification_label">額外通知</string>
     <string name="settings_monitor_connected_notification_description">顯示第二個通知，只在裝置已連接時出現。啟用此功能後，你可以隱藏持續的「無裝置」通知：在 Android 的 CAPod 通知設定中關閉「裝置狀態」類別。</string>
     <string name="settings_keep_notification_after_disconnect_label">斷線後保留通知</string>

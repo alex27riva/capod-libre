@@ -20,14 +20,6 @@
     <string name="general_example_label">Pvz.: %s</string>
     <string name="upgrade_capod_label">Naujinti CAPod</string>
     <string name="upgrade_capod_description">Gaukite papildomų funkcijų ir paremkite kūrėją.</string>
-    <string name="upgrade_benefit_themes">Temos pritaikymas</string>
-    <string name="upgrade_benefit_autoplay">Automatinis grojimas ir pauzė</string>
-    <string name="upgrade_benefit_popups">Iššokantis langas atidarius dėklą ir prisijungus</string>
-    <string name="upgrade_benefit_widgets">Pradinio ekrano valdikliai</string>
-    <string name="upgrade_benefit_device_settings">Išplėstiniai įrenginio nustatymai</string>
-    <string name="upgrade_benefit_device_controls">Ĭrenginio valdikliai &#8212; triukšmas, koteliai ir daugiau</string>
-    <string name="upgrade_benefit_support">Paremkite kūrėją</string>
-    <string name="upgrade_benefit_disclaimer">Funkcijų pasiekiamumas priklauso nuo jūsų ausinių ir įrenginio.</string>
     <string name="settings_monitor_connected_notification_label">Papildomas pranešimas</string>
     <string name="settings_monitor_connected_notification_description">Rodo antrą pranešimą, kuris rodomas tik tada, kai įrenginys prijungtas. Jei tai įjungta, galite paslėpti nuolatinį „Nėra įrenginių\" pranešimą: Android CAPod pranešimų nustatymuose išjunkite „Įrenginio būsena\" kategoriją.</string>
     <string name="settings_keep_notification_after_disconnect_label">Palikti pranešimą atjungus</string>

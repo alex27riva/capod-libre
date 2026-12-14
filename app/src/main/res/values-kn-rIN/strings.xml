@@ -20,14 +20,6 @@
     <string name="general_example_label">ಉದಾ.: %s</string>
     <string name="upgrade_capod_label">CAPod ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ</string>
     <string name="upgrade_capod_description">ಹೆಚ್ಚುವರಿ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಪಡೆಯಿರಿ ಮತ್ತು ಡೆವಲಪರ್‌ರನ್ನು ಬೆಂಬಲಿಸಿ.</string>
-    <string name="upgrade_benefit_themes">ಥೀಮ್ ಕಸ್ಟಮೈಸೇಶನ್</string>
-    <string name="upgrade_benefit_autoplay">ಆಟೋ-ಪ್ಲೇ ಮತ್ತು ಆಟೋ-ಪಾಸ್</string>
-    <string name="upgrade_benefit_popups">ಕೇಸ್ ತೆರೆದಾಗ ಮತ್ತು ಸಂಪರ್ಕದ ಸಮಯದಲ್ಲಿ ಪಾಪಪ್</string>
-    <string name="upgrade_benefit_widgets">ಹೋಮ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್‌ಗಳು</string>
-    <string name="upgrade_benefit_device_settings">ಸುಧಾರಿತ ಸಾಧನ ಸೆಟ್ಟಿಂಗ್ಸ್</string>
-    <string name="upgrade_benefit_device_controls">ಸಾಧನ ನಿಯಂತ್ರಣಗಳು — ಶಬ್ದ, ಸ್ಟೆಮ್ ಮತ್ತಿತರ ವಿಷಯಗಳು</string>
-    <string name="upgrade_benefit_support">ಡೆವಲಪರ್‌ಗೆ ಬೆಂಬಲ ನೀಡಿ</string>
-    <string name="upgrade_benefit_disclaimer">ವೈಶಿಷ್ಟ್ಯ ಲಭ್ಯತೆ ನಿಮ್ಮ ಹೆಡಫೋನ್ ಮತ್ತು ಸಾಧನದ ಮೇಲೆ ಅವಲಂಬಿಸುತ್ತದೆ.</string>
     <string name="settings_monitor_connected_notification_label">ಹೆಚ್ಚುವರಿ ಅಧಿಸೂಚನೆ</string>
     <string name="settings_monitor_connected_notification_description">ಸಾಧನ ಸಂಪರ್ಕಗೊಂಡಿರುವಾಗ ಮಾತ್ರ ಕಾಣಿಸಿಕೊಳ್ಳುವ ಎರಡನೇ ಅಧಿಸೂಚನೆಯನ್ನು ತೋರಿಸುತ್ತದೆ. ಇದನ್ನು ಆನ್ ಮಾಡಿದಾಗ, ನೀವು ಶಾಶ್ವತ \"ಯಾವುದೇ ಸಾಧನಗಳಿಲ್ಲ\" ಅಧಿಸೂಚನೆಯನ್ನು ಮರೆಮಾಡಬಹುದು: CAPod ಗಾಗಿ Android ನ ಅಧಿಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ \"ಸಾಧನ ಸ್ಥಿತಿ\" ವರ್ಗವನ್ನು ಆಫ್ ಮಾಡಿ.</string>
     <string name="settings_keep_notification_after_disconnect_label">ಸಂಪರ್ಕ ಕಡಿತದ ನಂತರ ಅಧಿಸೂಚನೆ ಇರಿಸಿ</string>

@@ -20,14 +20,6 @@
     <string name="general_example_label">דוגמא: %s</string>
     <string name="upgrade_capod_label">שדרוג CAPod</string>
     <string name="upgrade_capod_description">קבל תכונות נוספות ותמיכה במפתח.</string>
-    <string name="upgrade_benefit_themes">התאמה אישית של ערכת נושא</string>
-    <string name="upgrade_benefit_autoplay">השמעה אוטומטית והשהיה אוטומטית</string>
-    <string name="upgrade_benefit_popups">חלון קופץ בפתיחת הנרתיק וחיבור</string>
-    <string name="upgrade_benefit_widgets">ווידג\'טים למסך הבית</string>
-    <string name="upgrade_benefit_device_settings">הגדרות מכשיר מתקדמות</string>
-    <string name="upgrade_benefit_device_controls">בקרות מכשיר — רעש, זרועות ועוד</string>
-    <string name="upgrade_benefit_support">תמוך במפתח</string>
-    <string name="upgrade_benefit_disclaimer">זמינות התכונות תלויה באוזניות ובמכשיר שלך.</string>
     <string name="settings_monitor_connected_notification_label">התראה נוספת</string>
     <string name="settings_monitor_connected_notification_description">מציג התראה שנייה שמופיעה רק כשמכשיר מחובר. כשזה מופעל, אפשר להסתיר את ההתראה הקבועה \"אין מכשירים\": בהגדרות ההתראות של אנדרואיד עבור CAPod, כבה את הקטגוריה \"סטטוס מכשיר\".</string>
     <string name="settings_keep_notification_after_disconnect_label">שמור התראה לאחר ניתוק</string>

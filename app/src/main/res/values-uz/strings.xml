@@ -20,14 +20,6 @@
     <string name="general_example_label">Masalan: %s</string>
     <string name="upgrade_capod_label">CAPod\'ni yangilash</string>
     <string name="upgrade_capod_description">Qo\'shimcha funktsiyalarni oling va ishlab chiquvchini qo\'llab-quvvatlang.</string>
-    <string name="upgrade_benefit_themes">Mavzu sozlamalari</string>
-    <string name="upgrade_benefit_autoplay">Avtomatik ijro &amp; avtomatik to\'xtatish</string>
-    <string name="upgrade_benefit_popups">Quti ochilganda &amp; ulanishda qalqib chiquvchi oyna</string>
-    <string name="upgrade_benefit_widgets">Asosiy ekran vidjetlari</string>
-    <string name="upgrade_benefit_device_settings">Qurilmaning kengaytirilgan sozlamalari</string>
-    <string name="upgrade_benefit_device_controls">Qurilma boshqaruvlari — shovqin, soplar va boshqalar</string>
-    <string name="upgrade_benefit_support">Dasturchini qo\'llab-quvvatlash</string>
-    <string name="upgrade_benefit_disclaimer">Xususiyatlarning mavjudligi quloqchinlaringiz va qurilmangizga bog\'liq.</string>
     <string name="settings_monitor_connected_notification_label">Qo\'shimcha bildirishnoma</string>
     <string name="settings_monitor_connected_notification_description">Faqat qurilma ulangan paytda ko\'rinadigan ikkinchi bildirishnomani ko\'rsatadi. Bu yoqilganda, doimiy \"Qurilmalar yo\'q\" bildirishnomasini yashirishingiz mumkin: Android bildirishnoma sozlamalarida CAPod uchun \"Qurilma holati\" toifasini o\'chiring.</string>
     <string name="settings_keep_notification_after_disconnect_label">Uzilgandan keyin bildirishnomani saqlash</string>

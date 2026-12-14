@@ -20,14 +20,6 @@
     <string name="general_example_label">Нпр.: %s</string>
     <string name="upgrade_capod_label">Надогради CAPod</string>
     <string name="upgrade_capod_description">Добијте додатне функције и подржите програмера.</string>
-    <string name="upgrade_benefit_themes">Прилагођавање теме</string>
-    <string name="upgrade_benefit_autoplay">Аутоматско репродуковање и паузирање</string>
-    <string name="upgrade_benefit_popups">Искачући прозор при отварању кућишта и повезивању</string>
-    <string name="upgrade_benefit_widgets">Виџети почетног екрана</string>
-    <string name="upgrade_benefit_device_settings">Напредна подешавања уређаја</string>
-    <string name="upgrade_benefit_device_controls">Контроле уређаја &#8212; бука, дршке &amp; још</string>
-    <string name="upgrade_benefit_support">Подржите програмера</string>
-    <string name="upgrade_benefit_disclaimer">Доступност функција зависи од ваших слушалица и уређаја.</string>
     <string name="settings_monitor_connected_notification_label">Додатно обавештење</string>
     <string name="settings_monitor_connected_notification_description">Приказује другу обавијест која се појављује само док је уређај повезан. Када је ово укључено, можете сакрити трајну обавијест „Нема уређаја“: искључите категорију „Статус уређаја“ у поставкама обавијести за CAPod у Android-у.</string>
     <string name="settings_keep_notification_after_disconnect_label">Задржи обавештење након прекида везе</string>

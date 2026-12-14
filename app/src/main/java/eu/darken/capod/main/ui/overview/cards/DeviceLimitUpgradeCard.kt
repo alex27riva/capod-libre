@@ -75,23 +75,12 @@ fun DeviceLimitUpgradeCard(
                     text = stringResource(
                         when (upgradeType) {
                             UpgradeRepo.Type.FOSS -> R.string.general_donate_action
-                            UpgradeRepo.Type.GPLAY -> R.string.general_upgrade_action
                         }
                     ),
                 )
             }
         }
     }
-}
-
-@Preview2
-@Composable
-private fun DeviceLimitUpgradeCardGplayPreview() = PreviewWrapper {
-    DeviceLimitUpgradeCard(
-        hiddenCount = 2,
-        upgradeType = UpgradeRepo.Type.GPLAY,
-        onUpgrade = {},
-    )
 }
 
 @Preview2

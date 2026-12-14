@@ -20,14 +20,6 @@
     <string name="general_example_label">მაგ.: %s</string>
     <string name="upgrade_capod_label">CAPod-ის განახლება</string>
     <string name="upgrade_capod_description">მიიღეთ დამატებითი ფუნქციები და მხარი დაუჭირეთ დეველოპერს.</string>
-    <string name="upgrade_benefit_themes">თემის მორგება</string>
-    <string name="upgrade_benefit_autoplay">ავტო-დაკვრა და ავტო-პაუზა</string>
-    <string name="upgrade_benefit_popups">Popup ქეისის გახსნისა და დაკავშირებისას</string>
-    <string name="upgrade_benefit_widgets">მთავარი ეკრანის ვიჯეტები</string>
-    <string name="upgrade_benefit_device_settings">მოწყობილობის გაფართოებული პარამეტრები</string>
-    <string name="upgrade_benefit_device_controls">მოწყობილობის კონტროლი — ხმაური, ღეროები და სხვა</string>
-    <string name="upgrade_benefit_support">დეველოპერის მხარდაჭერა</string>
-    <string name="upgrade_benefit_disclaimer">ფუნქციის ხელმისაწვდომობა დამოკიდებულია თქვენს ყურსასმენსა და მოწყობილობაზე.</string>
     <string name="settings_monitor_connected_notification_label">დამატებითი შეტყობინება</string>
     <string name="settings_monitor_connected_notification_description">აჩვენებს მეორე შეტყობინებას, რომელიც მხოლოდ მოწყობილობის დაკავშირებისას ჩნდება. ამის ჩართვისას შეგიძლია დამალო მუდმივი „მოწყობილობები არ არის“ შეტყობინება: გამორთე „მოწყობილობის სტატუსი“ კატეგორია CAPod-ის Android-ის შეტყობინებების პარამეტრებში.</string>
     <string name="settings_keep_notification_after_disconnect_label">შეტყობინების შენარჩუნება გათიშვის შემდეგ</string>

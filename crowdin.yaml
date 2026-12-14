@@ -85,12 +85,6 @@
       }
     }
   }, {
-    "source": "/app/src/gplay/res/values/strings.xml",
-    "dest": "/strings-app-gplay.xml",
-    "translation": "/app/src/gplay/res/values-%android_code%/strings.xml",
-    #    "update_option" : "update_without_changes",
-    "languages_mapping": *stringmapping
-  }, {
     "source": "/app/src/foss/res/values/strings.xml",
     "dest": "/strings-app-foss.xml",
     "translation": "/app/src/foss/res/values-%android_code%/strings.xml",

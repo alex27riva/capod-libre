@@ -20,14 +20,6 @@
     <string name="general_example_label">مثال کے طور پر: %s</string>
     <string name="upgrade_capod_label">CAPod کو اپ گریڈ کریں</string>
     <string name="upgrade_capod_description">اضافی خصوصیات حاصل کریں اور ڈیولپر کی مدد کریں۔</string>
-    <string name="upgrade_benefit_themes">تھیم کی تخصیص</string>
-    <string name="upgrade_benefit_autoplay">خودکار چلائیں اور خودکار رکیں</string>
-    <string name="upgrade_benefit_popups">کیس کھلنے اور کنیکشن پر پاپ اپ</string>
-    <string name="upgrade_benefit_widgets">ہوم اسکرین ویجٹس</string>
-    <string name="upgrade_benefit_device_settings">ڈیوائس کی اعلی ترتیبات</string>
-    <string name="upgrade_benefit_device_controls">ڈیوائس کنٹرولز &#8212; شور، اسٹیمز &amp; مزید</string>
-    <string name="upgrade_benefit_support">ڈویلپر کی مدد کریں</string>
-    <string name="upgrade_benefit_disclaimer">فیچر کی دستیابی آپ کے ہیڈفونز اور ڈیوائس پر منحصر ہے۔</string>
     <string name="settings_monitor_connected_notification_label">اضافی اطلاع</string>
     <string name="settings_monitor_connected_notification_description">ایک دوسرا نوٹیفکیشن دکھاتا ہے جو صرف اس وقت نظر آتا ہے جب کوئی ڈیوائس منسلک ہو۔ اسے آن کرنے سے آپ مستقل \"کوئی ڈیوائس نہیں\" والا نوٹیفکیشن چھپا سکتے ہیں: CAPod کے لیے اینڈرائیڈ کی نوٹیفکیشن سیٹنگز میں \"ڈیوائس اسٹیٹس\" کیٹیگری کو بند کر دیں۔</string>
     <string name="settings_keep_notification_after_disconnect_label">منقطع ہونے کے بعد اطلاع رکھیں</string>

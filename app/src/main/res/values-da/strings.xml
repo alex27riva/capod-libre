@@ -20,14 +20,6 @@
     <string name="general_example_label">F.eks.: %s</string>
     <string name="upgrade_capod_label">Opgrader CAPod</string>
     <string name="upgrade_capod_description">Få yderligere funktioner og støt udvikleren.</string>
-    <string name="upgrade_benefit_themes">Tema-tilpasning</string>
-    <string name="upgrade_benefit_autoplay">Auto-afspilning &amp; auto-pause</string>
-    <string name="upgrade_benefit_popups">Popup ved åbning af etui &amp; tilslutning</string>
-    <string name="upgrade_benefit_widgets">Startskærm-widgets</string>
-    <string name="upgrade_benefit_device_settings">Avancerede enhedsindstillinger</string>
-    <string name="upgrade_benefit_device_controls">Enhedsbetjeninger &#8212; støj, stilke &amp; mere</string>
-    <string name="upgrade_benefit_support">Støt udvikleren</string>
-    <string name="upgrade_benefit_disclaimer">Funktionsadgang afhænger af dine høretelefoner og enhed.</string>
     <string name="settings_monitor_connected_notification_label">Ekstra notifikation</string>
     <string name="settings_monitor_connected_notification_description">Viser en ekstra notifikation, der kun vises, mens en enhed er tilsluttet. Med denne slået til kan du skjule den permanente \"Ingen enheder\"-notifikation: slå kategorien \"Enhedsstatus\" fra i Androids notifikationsindstillinger for CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Behold notifikation efter afbrydelse</string>

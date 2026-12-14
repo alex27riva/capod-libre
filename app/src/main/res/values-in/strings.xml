@@ -20,14 +20,6 @@
     <string name="general_example_label">Misalnya: %s</string>
     <string name="upgrade_capod_label">Tingkatkan CAPod</string>
     <string name="upgrade_capod_description">Dapatkan fitur tambahan dan dukung pengembang.</string>
-    <string name="upgrade_benefit_themes">Kustomisasi tema</string>
-    <string name="upgrade_benefit_autoplay">Putar otomatis &amp; jeda otomatis</string>
-    <string name="upgrade_benefit_popups">Popup saat kotak dibuka &amp; dihubungkan</string>
-    <string name="upgrade_benefit_widgets">Widget layar beranda</string>
-    <string name="upgrade_benefit_device_settings">Pengaturan perangkat lanjutan</string>
-    <string name="upgrade_benefit_device_controls">Kontrol perangkat &#8212; kebisingan, tangkai &amp; lainnya</string>
-    <string name="upgrade_benefit_support">Dukung pengembang</string>
-    <string name="upgrade_benefit_disclaimer">Ketersediaan fitur bergantung pada headphone dan perangkat Anda.</string>
     <string name="settings_monitor_connected_notification_label">Notifikasi tambahan</string>
     <string name="settings_monitor_connected_notification_description">Menampilkan pemberitahuan kedua yang hanya muncul saat perangkat terhubung. Dengan ini aktif, kamu dapat menyembunyikan pemberitahuan permanen \"Tidak ada perangkat\": nonaktifkan kategori \"Status perangkat\" di pengaturan pemberitahuan Android untuk CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Pertahankan notifikasi setelah terputus</string>

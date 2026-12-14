@@ -20,14 +20,6 @@
     <string name="general_example_label">उदा.: %s</string>
     <string name="upgrade_capod_label">CAPod अपग्रेड करा</string>
     <string name="upgrade_capod_description">अतिरिक्त वैशिष्ट्ये मिळवा आणि विकसकाला पाठिंबा द्या.</string>
-    <string name="upgrade_benefit_themes">थीम सानुकूलन</string>
-    <string name="upgrade_benefit_autoplay">ऑटो-प्ले आणि ऑटो-पॉज</string>
-    <string name="upgrade_benefit_popups">केस उघडताना आणि कनेक्शनवर पॉपअप</string>
-    <string name="upgrade_benefit_widgets">होम स्क्रीन विजेट</string>
-    <string name="upgrade_benefit_device_settings">प्रगत डिव्हाइस सेटिंग्ज</string>
-    <string name="upgrade_benefit_device_controls">डिव्हाइस नियंत्रणे — आवाज, स्टेम आणि बरेच काही</string>
-    <string name="upgrade_benefit_support">डेव्हलपरला समर्थन द्या</string>
-    <string name="upgrade_benefit_disclaimer">वैशिष्ट्य उपलब्धता तुमच्या हेडफोन आणि डिव्हाइसवर अवलंबून आहे.</string>
     <string name="settings_monitor_connected_notification_label">अतिरिक्त सूचना</string>
     <string name="settings_monitor_connected_notification_description">डिव्हाइस कनेक्ट असतानाच दिसणारी दुसरी सूचना दाखवते. हे सुरू असल्यास तुम्ही कायमस्वरूपी \"कोणतेही डिव्हाइस नाही\" ही सूचना लपवू शकता: CAPod साठी Android च्या सूचना सेटिंग्जमध्ये \"डिव्हाइस स्थिती\" श्रेणी बंद करा.</string>
     <string name="settings_keep_notification_after_disconnect_label">डिस्कनेक्ट झाल्यानंतर सूचना ठेवा</string>

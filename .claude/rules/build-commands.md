@@ -18,13 +18,13 @@ description: Gradle build, test, and lint commands, and what CI actually gates
 
 ```bash
 # Lint vitals — flavor x variant matrix. Note: Beta/Release only, never Debug.
-./gradlew lintVitalFossBeta lintVitalFossRelease lintVitalGplayBeta lintVitalGplayRelease
+./gradlew lintVitalFossBeta lintVitalFossRelease
 
 # Builds — Debug only
-./gradlew app:assembleFossDebug app:assembleGplayDebug
+./gradlew app:assembleFossDebug
 
-# Unit tests — both flavors
-./gradlew testFossDebugUnitTest testGplayDebugUnitTest
+# Unit tests
+./gradlew testFossDebugUnitTest
 ```
 
 Four non-Gradle checks also run, **unconditionally** — there is no path filter, so they gate your PR
@@ -52,8 +52,7 @@ pre-existing findings that CI never looks at. CI gates `lintVital*`, not `lint`.
 ## Other commands
 
 ```bash
-./gradlew assembleGplayRelease            # release build
-./gradlew bundleGplayRelease              # Play Store bundle
+./gradlew assembleFossRelease             # release build
 ANDROID_SERIAL=emulator-5554 ./gradlew :app-e2e:connectedFossDebugAndroidTest   # emulator only, see device-tests.md
 ./gradlew lintFix                         # auto-fix where possible
 ./gradlew updateLintBaseline              # refresh the baseline

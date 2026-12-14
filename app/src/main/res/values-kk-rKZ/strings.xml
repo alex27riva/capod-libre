@@ -20,14 +20,6 @@
     <string name="general_example_label">Мысалы: %s</string>
     <string name="upgrade_capod_label">CAPod жаңарту</string>
     <string name="upgrade_capod_description">Қосымша мүмкіндіктер алыңыз және әзірлеушіні қолдаңыз.</string>
-    <string name="upgrade_benefit_themes">Тақырыпты теңшеу</string>
-    <string name="upgrade_benefit_autoplay">Автоматты ойнату &amp; автоматты кідірту</string>
-    <string name="upgrade_benefit_popups">Футлярды ашу &amp; қосылу кезінде қалқымалы терезе</string>
-    <string name="upgrade_benefit_widgets">Басты экран виджеттері</string>
-    <string name="upgrade_benefit_device_settings">Құрылғының кеңейтілген параметрлері</string>
-    <string name="upgrade_benefit_device_controls">Құрылғыны басқару &#8212; шу, басу әрекеттері &amp; басқалар</string>
-    <string name="upgrade_benefit_support">Әзірлеушіні қолдау</string>
-    <string name="upgrade_benefit_disclaimer">Мүмкіндіктердің қолжетімділігі құлаққабыңызға және құрылғыңызға байланысты.</string>
     <string name="settings_monitor_connected_notification_label">Қосымша хабарландыру</string>
     <string name="settings_monitor_connected_notification_description">Екінші хабарландыру тек құрылғы қосылған кезде көрсетіледі. Бұл қосулы болғанда, тұрақты «Құрылғы жоқ» хабарландыруын жасыруға болады: Android-тің хабарландыру параметрлерінде CAPod үшін «Құрылғы күйі» санатын өшіріңіз.</string>
     <string name="settings_keep_notification_after_disconnect_label">Ажыратылғаннан кейін хабарландыруды сақтау</string>

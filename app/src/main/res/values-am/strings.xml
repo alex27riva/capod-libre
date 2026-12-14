@@ -20,14 +20,6 @@
     <string name="general_example_label">ለምሳሌ፦ %s</string>
     <string name="upgrade_capod_label">CAPodን አሻሽል</string>
     <string name="upgrade_capod_description">ተጨማሪ ባህሪያትን ያግኙ እና ገንቢውን ይደግፉ።</string>
-    <string name="upgrade_benefit_themes">ጭብጥ ብጁ አሰናዳ</string>
-    <string name="upgrade_benefit_autoplay">ራስ-ሰር አጫውት &amp; ራስ-ሰር አቁም</string>
-    <string name="upgrade_benefit_popups">ቴሌ ሲከፈት &amp; ሲገናኝ ፖፕ-አፕ</string>
-    <string name="upgrade_benefit_widgets">የመነሻ ስክሪን ዊጀቶች</string>
-    <string name="upgrade_benefit_device_settings">የተሻሻሉ የመሣሪያ ቅንብሮች</string>
-    <string name="upgrade_benefit_device_controls">የመሣሪያ መቆጣጠሪያዎች — ጫጫታ፣ ሙሉ እጅ እና ተጨማሪ</string>
-    <string name="upgrade_benefit_support">ገንቢውን ደግፍ</string>
-    <string name="upgrade_benefit_disclaimer">የባህሪያት አቅርቦት በጆሮ ማዳመጫዎ እና መሣሪያዎ ላይ ይወሰናል።</string>
     <string name="settings_monitor_connected_notification_label">ተጨማሪ ማሳወቂያ</string>
     <string name="settings_monitor_connected_notification_description">አንድ መሣሪያ ሲገናኝ ተጨማሪ ማሳወቂያ ያሳያል። ይህ የ \"የመሣሪያ ሁኔታ\" ቻናልን በማሰናከል ቋሚውን \"ምንም መሣሪያዎች የሉም\" የሚለውን ማሳወቂያ እንዲደብቁ ያስችልዎታል።</string>
     <string name="settings_keep_notification_after_disconnect_label">ከተነተቀ በኋላ ማሳወቂያውን ይያዙ</string>

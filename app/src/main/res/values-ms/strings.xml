@@ -20,14 +20,6 @@
     <string name="general_example_label">Cth.: %s</string>
     <string name="upgrade_capod_label">Naik taraf CAPod</string>
     <string name="upgrade_capod_description">Dapatkan ciri tambahan dan sokong pembangun.</string>
-    <string name="upgrade_benefit_themes">Penyesuaian tema</string>
-    <string name="upgrade_benefit_autoplay">Main automatik &amp; jeda automatik</string>
-    <string name="upgrade_benefit_popups">Popup semasa buka kotak &amp; sambungan</string>
-    <string name="upgrade_benefit_widgets">Widget skrin utama</string>
-    <string name="upgrade_benefit_device_settings">Tetapan peranti lanjutan</string>
-    <string name="upgrade_benefit_device_controls">Kawalan peranti &#8212; hingar, batang &amp; lain-lain</string>
-    <string name="upgrade_benefit_support">Sokong pembangun</string>
-    <string name="upgrade_benefit_disclaimer">Ketersediaan ciri bergantung pada fon kepala dan peranti anda.</string>
     <string name="settings_monitor_connected_notification_label">Pemberitahuan tambahan</string>
     <string name="settings_monitor_connected_notification_description">Menunjukkan pemberitahuan kedua yang hanya muncul semasa peranti disambungkan. Dengan ini dihidupkan, anda boleh sembunyikan pemberitahuan \"Tiada peranti\" yang kekal: matikan kategori \"Status peranti\" dalam tetapan pemberitahuan Android untuk CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Kekalkan pemberitahuan selepas nyahsambung</string>

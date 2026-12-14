@@ -410,11 +410,6 @@ object MockPodDataProvider {
         type = UpgradeRepo.Type.FOSS,
         isPro = isPro,
     )
-
-    fun gplayInfo(isPro: Boolean = false): UpgradeRepo.Info = MockUpgradeInfo(
-        type = UpgradeRepo.Type.GPLAY,
-        isPro = isPro,
-    )
 }
 
 private data class MockUpgradeInfo(

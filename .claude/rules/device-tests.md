@@ -11,15 +11,14 @@ paths:
 
 `:app-e2e` is a `com.android.test` module that drives the installed app with UiAutomator, the way a
 user does. It is self-instrumenting: the tests run in their own process, so they can `pm clear`,
-force-stop and relaunch the app. Its sources live in `src/main` (both flavors), `src/foss` and
-`src/gplay`, not in `androidTest`. Selectors look up the app's string resources by name through
+force-stop and relaunch the app. Its sources live in `src/main` and `src/foss`, not in
+`androidTest`. Selectors look up the app's string resources by name through
 `CapodApp.text(...)`/`desc(...)`, never English literals. Pod model names are the exception: they
 are code constants, not resources.
 
 | Test | Flavor | Covers |
 |---|---|---|
-| `GoldenPathTest` | both | Onboarding, granting the dashboard's permissions through its cards and the system dialog, relaunch skips onboarding |
-| `UpgradeScreenTest` | gplay | Without a Play Store the upgrade screen reports Play as unavailable and settles on "prices unavailable" |
+| `GoldenPathTest` | foss | Onboarding, granting the dashboard's permissions through its cards and the system dialog, relaunch skips onboarding |
 | `UpgradeTest` | foss | State set up in an older release survives an in-place upgrade |
 
 An emulator never receives AirPods advertisements and cannot open an AAP session, so nothing that
@@ -34,7 +33,6 @@ the run reaches. Point it only at an emulator started for the run.
 
 ```bash
 ANDROID_SERIAL=emulator-5554 ./gradlew :app-e2e:connectedFossDebugAndroidTest
-ANDROID_SERIAL=emulator-5554 ./gradlew :app-e2e:connectedGplayDebugAndroidTest
 ```
 
 ## Minified builds
@@ -85,9 +83,9 @@ ANDROID_SERIAL=emulator-5554 tools/upgrade-test.sh \
 ## CI
 
 The `Emulator tests` workflow (`.github/workflows/emulator.yml`) runs the FOSS debug tests on API 30
-and API 36 AOSP images, which have no Play services. API 36 additionally runs the GPlay debug
-tests, both flavors' beta builds through `tools/device-test.sh`, and the upgrade test between the
+and API 36 AOSP images, which have no Play services. API 36 additionally runs the beta build
+through `tools/device-test.sh`, and the upgrade test between the
 beta builds of the nearest `v*` tag before `HEAD` and the current code. The
 `device-tests-api-<level>` artifact, uploaded even when tests fail, holds the reports plus a
-screenshot and window dump of every failed test, and on API 36 the GPlay beta's R8 mapping. Pull
+screenshot and window dump of every failed test. Pull
 requests that only touch Markdown, `.claude/` or `fastlane/` skip the workflow.

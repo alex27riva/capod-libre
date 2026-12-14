@@ -20,14 +20,6 @@
     <string name="general_example_label">例如：%s</string>
     <string name="upgrade_capod_label">升级 CAPod</string>
     <string name="upgrade_capod_description">享用额外的功能并支持开发者。</string>
-    <string name="upgrade_benefit_themes">主题定制</string>
-    <string name="upgrade_benefit_autoplay">自动播放 &amp; 自动暂停</string>
-    <string name="upgrade_benefit_popups">打开耳机盒 &amp; 连接时弹出提示</string>
-    <string name="upgrade_benefit_widgets">主屏幕小组件</string>
-    <string name="upgrade_benefit_device_settings">高级设备设置</string>
-    <string name="upgrade_benefit_device_controls">设备控制 — 噪音、柄及更多</string>
-    <string name="upgrade_benefit_support">支持开发者</string>
-    <string name="upgrade_benefit_disclaimer">功能可用性取决于您的耳机和设备。</string>
     <string name="settings_monitor_connected_notification_label">额外通知</string>
     <string name="settings_monitor_connected_notification_description">显示一个仅在设备连接时出现的第二个通知。启用此功能后，你可以隐藏“无设备”的常驻通知：在 Android 的通知设置中关闭 CAPod 的“设备状态”类别。</string>
     <string name="settings_keep_notification_after_disconnect_label">断开连接后保持通知</string>

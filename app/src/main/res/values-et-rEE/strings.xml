@@ -20,14 +20,6 @@
     <string name="general_example_label">Nt: %s</string>
     <string name="upgrade_capod_label">Maksa CAPodi eest</string>
     <string name="upgrade_capod_description">Saate lisavõimalusi ja toetate arendajat.</string>
-    <string name="upgrade_benefit_themes">Teema kohandamine</string>
-    <string name="upgrade_benefit_autoplay">Automaatesitus ja automaatne paus</string>
-    <string name="upgrade_benefit_popups">Hüpikaken korpuse avamisel ja ühendamisel</string>
-    <string name="upgrade_benefit_widgets">Avakuva vidinad</string>
-    <string name="upgrade_benefit_device_settings">Täpsemad seadme seaded</string>
-    <string name="upgrade_benefit_device_controls">Seadme juhtnupud &#8212; müra, varred ja muud</string>
-    <string name="upgrade_benefit_support">Toeta arendajat</string>
-    <string name="upgrade_benefit_disclaimer">Funktsioonide saadavus sõltub kõrvaklappidest ja seadmest.</string>
     <string name="settings_monitor_connected_notification_label">Lisateavitus</string>
     <string name="settings_monitor_connected_notification_description">Kuvab teist teavitust, mis kuvatakse ainult siis, kui seade on ühendatud. Selle lubamisel saad peita püsivat teatavitust „Seadmeid pole“: lülita välja kategooria „Seadme olek“ Androidi teavituste seadetes CAPodi jaoks.</string>
     <string name="settings_keep_notification_after_disconnect_label">Kuva teadet ka pärast eemaldamist</string>

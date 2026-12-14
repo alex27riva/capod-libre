@@ -20,14 +20,6 @@
     <string name="general_example_label">ഉദാ: %s</string>
     <string name="upgrade_capod_label">CAPod അപ്‌ഗ്രേഡ് ചെയ്യുക</string>
     <string name="upgrade_capod_description">കൂടുതൽ സവിശേഷതകൾ നേടുകയും ഡെവലപ്പറെ പിന്തുണയ്ക്കുകയും ചെയ്യുക.</string>
-    <string name="upgrade_benefit_themes">തീം ഇഷ്ടാനുസൃതമാക്കൽ</string>
-    <string name="upgrade_benefit_autoplay">ഓട്ടോ-പ്ലേ &amp; ഓട്ടോ-പോസ്</string>
-    <string name="upgrade_benefit_popups">കേസ് തുറക്കുമ്പോഴും കണക്ഷൻ സമയത്തും പോപ്പ്അപ്പ്</string>
-    <string name="upgrade_benefit_widgets">ഹോം സ്ക്രീൻ വിജറ്റുകൾ</string>
-    <string name="upgrade_benefit_device_settings">വിപുലമായ ഉപകരണ ക്രമീകരണങ്ങൾ</string>
-    <string name="upgrade_benefit_device_controls">ഉപകരണ നിയന്ത്രണങ്ങൾ — നോയ്‌സ്, സ്റ്റെംസ്, കൂടുതലും</string>
-    <string name="upgrade_benefit_support">ഡെവലപ്പറെ പിന്തുണയ്ക്കുക</string>
-    <string name="upgrade_benefit_disclaimer">ഫീചർ ലഭ്യത നിങ്ങളുടെ ഹെഡ്‌ഫോണിലും ഉപകരണത്തിലും ആശ്രയിക്കുന്നു.</string>
     <string name="settings_monitor_connected_notification_label">അധിക അറിയിപ്പ്</string>
     <string name="settings_monitor_connected_notification_description">ഒരു ഉപകരണം കണക്റ്റ് ചെയ്തിരിക്കുമ്പോൾ മാത്രം ദൃശ്യമാകുന്ന രണ്ടാമത്തെ അറിയിപ്പ് ഇത് കാണിക്കുന്നു. ഇത് ഓണാക്കിയാൽ, സ്ഥിരമായ \"ഉപകരണങ്ങളൊന്നുമില്ല\" അറിയിപ്പ് നിങ്ങൾക്ക് മറയ്ക്കാം: Android-ന്റെ അറിയിപ്പ് ക്രമീകരണങ്ങളിൽ CAPod-നായുള്ള \"ഉപകരണ നില\" വിഭാഗം ഓഫാക്കുക.</string>
     <string name="settings_keep_notification_after_disconnect_label">വിച്ഛേദിച്ച ശേഷം അറിയിപ്പ് നിലനിർത്തുക</string>

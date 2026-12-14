@@ -20,14 +20,6 @@
     <string name="general_example_label">Жишээ нь: %s</string>
     <string name="upgrade_capod_label">CAPod-г шинэчлэх</string>
     <string name="upgrade_capod_description">Нэмэлт боломжуудыг авч, хөгжүүлэгчийг дэмжинэ үү.</string>
-    <string name="upgrade_benefit_themes">Загварын тохиргоо</string>
-    <string name="upgrade_benefit_autoplay">Автомат тоглуулах &amp; автомат зогсоох</string>
-    <string name="upgrade_benefit_popups">Тохиолдол нээх &amp; холбогдох үед popup</string>
-    <string name="upgrade_benefit_widgets">Нүүр дэлгэцийн виджетүүд</string>
-    <string name="upgrade_benefit_device_settings">Төхөөрөмжийн нарийнчилсан тохиргоо</string>
-    <string name="upgrade_benefit_device_controls">Төхөөрөмжийн удирдлага &#8212; чимээ, иш &amp; бусад</string>
-    <string name="upgrade_benefit_support">Хөгжүүлэгчийг дэмжих</string>
-    <string name="upgrade_benefit_disclaimer">Функцийн боломж таны чихэвч болон төхөөрөмжөөс хамаарна.</string>
     <string name="settings_monitor_connected_notification_label">Нэмэлт мэдэгдэл</string>
     <string name="settings_monitor_connected_notification_description">Төхөөрөмж холбогдож байх үед л гарч ирэх хоёр дахь мэдэгдлийг харуулна. Үүнийг асаасан бол \"Төхөөрөмжгүй\" гэсэн байнгын мэдэгдлийг нуух боломжтой: Android-ийн мэдэгдлийн тохиргоонд CAPod-ын \"Төхөөрөмжийн төлөв\" ангиллыг унтраа.</string>
     <string name="settings_keep_notification_after_disconnect_label">Салсны дараа мэдэгдлийг хадгалах</string>

@@ -25,7 +25,6 @@ android {
             // Its phases need an APK swap in between, so tools/upgrade-test.sh runs them outside Gradle.
             testInstrumentationRunnerArguments["notClass"] = "eu.darken.capod.e2e.UpgradeTest"
         }
-        create("gplay") { dimension = "version" }
     }
 
     compileOptions {

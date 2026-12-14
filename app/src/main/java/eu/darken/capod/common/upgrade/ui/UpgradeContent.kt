@@ -1,12 +1,9 @@
 package eu.darken.capod.common.upgrade.ui
 
 import androidx.annotation.StringRes
-import androidx.compose.animation.animateContentSize
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
@@ -21,17 +18,12 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.twotone.ArrowBack
-import androidx.compose.material.icons.twotone.CheckCircle
-import androidx.compose.material.icons.twotone.WarningAmber
-import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CardColors
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CenterAlignedTopAppBar
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ElevatedCard
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
@@ -45,7 +37,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
@@ -54,8 +45,6 @@ import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.material3.IconButton
@@ -64,33 +53,9 @@ import eu.darken.capod.common.compose.Preview2
 import eu.darken.capod.common.compose.PreviewWrapper
 
 internal object UpgradeScreenTags {
-    const val LOADING = "upgrade_loading"
-    const val ACTIONS = "upgrade_actions"
     const val MASCOT_HAPPY = "upgrade_mascot_happy"
     const val MASCOT_GRUMPY = "upgrade_mascot_grumpy"
-    const val FOSS_SPONSOR = "upgrade_foss_sponsor"
-    const val FOSS_STATUS_FREE = "upgrade_foss_status_free"
     const val FOSS_STATUS_UPGRADED = "upgrade_foss_status_upgraded"
-    const val FOSS_SHOW_OPTIONS = "upgrade_foss_show_options"
-    const val FOSS_DONATE = "upgrade_foss_donate"
-    const val GPLAY_SUBSCRIPTION = "upgrade_gplay_subscription"
-    const val GPLAY_SUBSCRIPTION_SPINNER = "upgrade_gplay_subscription_spinner"
-    const val GPLAY_IAP = "upgrade_gplay_iap"
-    const val GPLAY_IAP_SPINNER = "upgrade_gplay_iap_spinner"
-    const val GPLAY_RESTORE = "upgrade_gplay_restore"
-    const val GPLAY_RESTORE_BANNER = "upgrade_gplay_restore_banner"
-    const val GPLAY_RESTORE_BANNER_ACTION = "upgrade_gplay_restore_banner_action"
-    const val GPLAY_UNAVAILABLE = "upgrade_gplay_unavailable"
-    const val GPLAY_RETRY = "upgrade_gplay_retry"
-    const val GPLAY_OWNED_HERO = "upgrade_gplay_owned_hero"
-    const val GPLAY_OWNED_IAP = "upgrade_gplay_owned_iap"
-    const val GPLAY_OWNED_SUB = "upgrade_gplay_owned_sub"
-    const val GPLAY_MANAGE_SUB = "upgrade_gplay_manage_sub"
-    const val GPLAY_PENDING = "upgrade_gplay_pending"
-    const val GPLAY_GRACE = "upgrade_gplay_grace"
-    const val GPLAY_GRACE_SPINNER = "upgrade_gplay_grace_spinner"
-    const val GPLAY_GRACE_RESTORE = "upgrade_gplay_grace_restore"
-    const val HERO = "upgrade_hero"
 }
 
 // The app's brand title, composed through the flavor's title template so translators own the word
@@ -355,135 +320,6 @@ internal fun UpgradeHeader(
     }
 }
 
-private val HERO_GAP = 16.dp
-
-// Below this much room for the copy the side-by-side split stops paying for itself: measured on a
-// 320dp screen at 200% font, the row wrapped the preamble over 10 lines (breaking a word mid-way)
-// and came out TALLER than stacking, which needs 6. Scaled by fontScale because the squeeze comes
-// from text size as much as from screen width — at 200% font even a normal-width phone must stack.
-private val HERO_MIN_TEXT_WIDTH = 150.dp
-
-// The screen opener: mascot and preamble in one card instead of a floating icon stacked on a
-// separate text box. Side-by-side keeps the mascot at eye level with the copy it introduces, and
-// buys back the vertical space the standalone header used to spend above the fold — but only while
-// the copy still has room to breathe, hence the stacked fallback.
-@Composable
-internal fun UpgradeHeroCard(
-    text: String,
-    modifier: Modifier = Modifier,
-    mascotSize: Dp = 88.dp,
-    happy: Boolean = true,
-    colors: CardColors = CardDefaults.elevatedCardColors(),
-) {
-    ElevatedCard(
-        modifier = modifier
-            .fillMaxWidth()
-            .testTag(UpgradeScreenTags.HERO),
-        colors = colors,
-    ) {
-        BoxWithConstraints(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(8.dp)
-                .padding(end = 8.dp),
-        ) {
-            val minTextWidth = HERO_MIN_TEXT_WIDTH * LocalDensity.current.fontScale
-            if (maxWidth - mascotSize - HERO_GAP < minTextWidth) {
-                Column(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(12.dp),
-                ) {
-                    UpgradeMascot(
-                        size = mascotSize,
-                        happy = happy,
-                    )
-                    Text(
-                        text = text,
-                        style = MaterialTheme.typography.bodyMedium,
-                        modifier = Modifier.fillMaxWidth(),
-                    )
-                }
-            } else {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(HERO_GAP),
-                ) {
-                    UpgradeMascot(
-                        size = mascotSize,
-                        happy = happy,
-                    )
-                    Text(
-                        text = text,
-                        style = MaterialTheme.typography.bodyMedium,
-                        modifier = Modifier.weight(1f),
-                    )
-                }
-            }
-        }
-    }
-}
-
-// Preview copy matches the shipped preamble in length: the mascot/text split only reads correctly
-// if the text wraps like it does in the app.
-private const val PREVIEW_PREAMBLE =
-    "CAPod is developed by a single person. Upgrading unlocks extra features and helps keep the app alive."
-
-@Preview2
-@Composable
-private fun UpgradeHeroCardPreview() {
-    PreviewWrapper {
-        Column(modifier = Modifier.padding(16.dp)) {
-            UpgradeHeroCard(text = PREVIEW_PREAMBLE)
-        }
-    }
-}
-
-// Preview2 only varies light/dark, so it can never reach the stacked branch. These two pin the
-// thresholds that flip it: a narrow screen, and a normal-width screen at 200% font. 280dp, not
-// 320dp: at 320dp the text still gets ~160dp once the paddings come off, so the row survives.
-@Preview(showBackground = true, name = "Compact width", widthDp = 280)
-@Preview(showBackground = true, name = "Huge font", fontScale = 2f)
-@Composable
-private fun UpgradeHeroCardCompactPreview() {
-    PreviewWrapper {
-        Column(modifier = Modifier.padding(16.dp)) {
-            UpgradeHeroCard(text = PREVIEW_PREAMBLE)
-        }
-    }
-}
-
-// Both flavors tint the hero: FOSS on primaryContainer, GPLAY on secondaryContainer. Neither is
-// the composable's default, so the default-colored preview above would not catch a contrast
-// regression on the colors that actually ship.
-@Preview2
-@Composable
-private fun UpgradeHeroCardTintedPreview() {
-    PreviewWrapper {
-        Column(
-            modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp),
-        ) {
-            UpgradeHeroCard(
-                text = PREVIEW_PREAMBLE,
-                colors = CardDefaults.elevatedCardColors(
-                    containerColor = MaterialTheme.colorScheme.primaryContainer,
-                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
-                ),
-            )
-            UpgradeHeroCard(
-                text = PREVIEW_PREAMBLE,
-                happy = false,
-                colors = CardDefaults.elevatedCardColors(
-                    containerColor = MaterialTheme.colorScheme.secondaryContainer,
-                    contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
-                ),
-            )
-        }
-    }
-}
-
 @Composable
 internal fun UpgradeSectionCard(
     title: String,
@@ -562,218 +398,4 @@ internal fun UpgradeSectionBody(
         color = MaterialTheme.colorScheme.onSurfaceVariant,
         modifier = modifier.fillMaxWidth(),
     )
-}
-
-// capod ships its upgrade benefits as individually translated ids (76 locales) instead of one
-// bulleted blob — rendered through the canonical feature list, with the disclaimer as the trailing
-// non-bullet line the list already styles as a plain hint.
-@Composable
-internal fun upgradeBenefitsText(): String = buildString {
-    UPGRADE_BENEFITS.forEach { appendLine("• ${stringResource(it)}") }
-    append(stringResource(R.string.upgrade_benefit_disclaimer))
-}
-
-private val UPGRADE_BENEFITS = listOf(
-    R.string.upgrade_benefit_themes,
-    R.string.upgrade_benefit_autoplay,
-    R.string.upgrade_benefit_popups,
-    R.string.upgrade_benefit_widgets,
-    R.string.upgrade_benefit_device_settings,
-    R.string.upgrade_benefit_device_controls,
-    R.string.upgrade_benefit_support,
-)
-
-@Composable
-internal fun UpgradeFeatureList(
-    text: String,
-    modifier: Modifier = Modifier,
-) {
-    Column(
-        modifier = modifier.fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(10.dp),
-    ) {
-        text.lineSequence()
-            .map { it.trim() }
-            .filter { it.isNotEmpty() }
-            .forEach { line ->
-                if (line.startsWith("•")) {
-                    UpgradeFeatureRow(text = line.removePrefix("•").trim())
-                } else {
-                    Text(
-                        text = line,
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            }
-    }
-}
-
-@Composable
-private fun UpgradeFeatureRow(
-    text: String,
-    modifier: Modifier = Modifier,
-) {
-    Row(
-        modifier = modifier.fillMaxWidth(),
-        verticalAlignment = Alignment.Top,
-        horizontalArrangement = Arrangement.spacedBy(10.dp),
-    ) {
-        Icon(
-            imageVector = Icons.TwoTone.CheckCircle,
-            contentDescription = null,
-            tint = MaterialTheme.colorScheme.primary,
-            modifier = Modifier
-                .padding(top = 2.dp)
-                .size(18.dp),
-        )
-        Text(
-            text = text,
-            style = MaterialTheme.typography.bodyMedium,
-            modifier = Modifier.weight(1f),
-        )
-    }
-}
-
-@Composable
-internal fun UpgradeHintText(
-    text: String,
-    modifier: Modifier = Modifier,
-) {
-    Text(
-        text = text,
-        style = MaterialTheme.typography.labelSmall,
-        color = MaterialTheme.colorScheme.onSurfaceVariant,
-        textAlign = TextAlign.Center,
-        modifier = modifier.fillMaxWidth(),
-    )
-}
-
-@Composable
-internal fun UpgradeActionCard(
-    modifier: Modifier = Modifier,
-    colors: CardColors? = null,
-    content: @Composable ColumnScope.() -> Unit,
-) {
-    val cardColors = colors ?: CardDefaults.elevatedCardColors(
-        containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
-    )
-
-    ElevatedCard(
-        modifier = modifier.fillMaxWidth(),
-        colors = cardColors,
-    ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(18.dp)
-                .animateContentSize(),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(8.dp),
-            content = content,
-        )
-    }
-}
-
-@Composable
-internal fun UpgradeLoadingBlock(
-    modifier: Modifier = Modifier,
-) {
-    Column(
-        modifier = modifier
-            .fillMaxWidth()
-            .padding(vertical = 18.dp)
-            .testTag(UpgradeScreenTags.LOADING),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(12.dp),
-    ) {
-        CircularProgressIndicator()
-        Text(
-            text = stringResource(R.string.general_progress_loading),
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
-    }
-}
-
-@Composable
-internal fun UpgradeInlineStateCard(
-    title: String,
-    body: String,
-    icon: ImageVector,
-    modifier: Modifier = Modifier,
-    content: @Composable ColumnScope.() -> Unit = {},
-) {
-    UpgradeSectionCard(
-        title = title,
-        icon = icon,
-        modifier = modifier.testTag(UpgradeScreenTags.GPLAY_UNAVAILABLE),
-        iconTint = MaterialTheme.colorScheme.onErrorContainer,
-        colors = CardDefaults.elevatedCardColors(
-            containerColor = MaterialTheme.colorScheme.errorContainer,
-            contentColor = MaterialTheme.colorScheme.onErrorContainer,
-        ),
-    ) {
-        Text(
-            text = body,
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onErrorContainer,
-        )
-        content()
-    }
-}
-
-@Preview2
-@Composable
-private fun UpgradeInlineStateCardPreview() {
-    PreviewWrapper {
-        Column(modifier = Modifier.padding(16.dp)) {
-            UpgradeInlineStateCard(
-                title = "Offers unavailable",
-                body = "Google Play did not answer. This is usually temporary.",
-                icon = Icons.TwoTone.WarningAmber,
-            ) {
-                OutlinedButton(
-                    onClick = {},
-                    modifier = Modifier.fillMaxWidth(),
-                    colors = ButtonDefaults.outlinedButtonColors(
-                        contentColor = MaterialTheme.colorScheme.onErrorContainer,
-                        disabledContentColor = MaterialTheme.colorScheme.onErrorContainer.copy(alpha = 0.38f),
-                    ),
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.onErrorContainer),
-                ) {
-                    Text("Retry")
-                }
-            }
-        }
-    }
-}
-
-// The latched state the card shows after the retry was tapped: the contrast of a DISABLED button on
-// errorContainer is the part the default theming gets wrong, so it needs its own preview.
-@Preview2
-@Composable
-private fun UpgradeInlineStateCardDisabledActionPreview() {
-    PreviewWrapper {
-        Column(modifier = Modifier.padding(16.dp)) {
-            UpgradeInlineStateCard(
-                title = "Offers unavailable",
-                body = "Google Play did not answer. This is usually temporary.",
-                icon = Icons.TwoTone.WarningAmber,
-            ) {
-                OutlinedButton(
-                    onClick = {},
-                    enabled = false,
-                    modifier = Modifier.fillMaxWidth(),
-                    colors = ButtonDefaults.outlinedButtonColors(
-                        contentColor = MaterialTheme.colorScheme.onErrorContainer,
-                        disabledContentColor = MaterialTheme.colorScheme.onErrorContainer.copy(alpha = 0.38f),
-                    ),
-                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.onErrorContainer.copy(alpha = 0.1f)),
-                ) {
-                    Text("Retry")
-                }
-            }
-        }
-    }
 }

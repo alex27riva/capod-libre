@@ -20,14 +20,6 @@
     <string name="general_example_label">Mînak: %s</string>
     <string name="upgrade_capod_label">CAPod nûjen bike</string>
     <string name="upgrade_capod_description">Taybetmendiyên zêdetir bistînin û piştgiriyê bidin pêşvebir.</string>
-    <string name="upgrade_benefit_themes">Xweşandina temayê</string>
-    <string name="upgrade_benefit_autoplay">Otomatîk lêdan &amp; otomatîk rawestin</string>
-    <string name="upgrade_benefit_popups">Popup dema vekirina qutiyê &amp; girêdanê</string>
-    <string name="upgrade_benefit_widgets">Widgetên ekrana malê</string>
-    <string name="upgrade_benefit_device_settings">Mîhengen pêşkertî yên cîhazê</string>
-    <string name="upgrade_benefit_device_controls">Kontrolên cîhazê — deng, stûn &amp; zêdetir</string>
-    <string name="upgrade_benefit_support">Pêşdebir piştgirî bike</string>
-    <string name="upgrade_benefit_disclaimer">Hebûna taybet mendêyê bi kulaklîkên we û amûrê ve girêdayî ye.</string>
     <string name="settings_monitor_connected_notification_label">Agahdariya zêde</string>
     <string name="settings_monitor_connected_notification_description">Agadarkirek din tenê dema cihûzek girêdahî ye derdikeve. Gava vê vekirî, hûn dikarin agadarkirî \'Cihûz tune\' hilatin: kategorî \'Rewşa cihûzê\' di mîhengên yademkiriya Android-ê yî CAPod-ê derxistin.</string>
     <string name="settings_keep_notification_after_disconnect_label">Piştî qutbûnê agahdariyê biparêze</string>

@@ -20,14 +20,6 @@
     <string name="general_example_label">Exemple : %s</string>
     <string name="upgrade_capod_label">Passer à CAPod Pro</string>
     <string name="upgrade_capod_description">Obtenez des fonctions supplémentaires et soutenez le développeur.</string>
-    <string name="upgrade_benefit_themes">Personnalisation du thème</string>
-    <string name="upgrade_benefit_autoplay">Lecture et pause automatiques</string>
-    <string name="upgrade_benefit_popups">Fenêtre contextuelle à l’ouverture de l’étui et à la connexion</string>
-    <string name="upgrade_benefit_widgets">Widgets sur l’écran d’accueil</string>
-    <string name="upgrade_benefit_device_settings">Paramètres avancés de l’appareil</string>
-    <string name="upgrade_benefit_device_controls">Commandes de l’appareil : contrôle du bruit, appuis sur les tiges et autres fonctions</string>
-    <string name="upgrade_benefit_support">Soutenir le développeur</string>
-    <string name="upgrade_benefit_disclaimer">La disponibilité des fonctions dépend de votre casque ou de vos écouteurs, ainsi que de votre appareil.</string>
     <string name="settings_monitor_connected_notification_label">Notification supplémentaire</string>
     <string name="settings_monitor_connected_notification_description">Affiche une seconde notification, visible seulement si un appareil est connecté. Si vous activez cette option, vous pouvez cacher la notification permanente « Pas d’appareil » : désactivez la catégorie « État de l’appareil » dans les paramètres de notification Android de CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Garder la notification après déconnexion</string>

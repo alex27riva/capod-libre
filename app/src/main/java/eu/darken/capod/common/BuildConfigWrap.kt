@@ -25,14 +25,12 @@ object BuildConfigWrap {
     }
 
     val FLAVOR: Flavor = when (val flav = getBuildConfigValue("FLAVOR") as String?) {
-        "gplay" -> Flavor.GPLAY
         "foss" -> Flavor.FOSS
         null -> Flavor.NONE
         else -> throw IllegalStateException("Unknown flavor: $flav")
     }
 
     enum class Flavor {
-        GPLAY,
         FOSS,
         NONE,
         ;

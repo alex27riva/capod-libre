@@ -20,14 +20,6 @@
     <string name="general_example_label">Esim.: %s</string>
     <string name="upgrade_capod_label">Päivitä CAPod</string>
     <string name="upgrade_capod_description">Hanki lisäominaisuuksia ja tue kehittäjää.</string>
-    <string name="upgrade_benefit_themes">Teeman mukauttaminen</string>
-    <string name="upgrade_benefit_autoplay">Automaattinen toisto &amp; tauko</string>
-    <string name="upgrade_benefit_popups">Ponnahdusikkuna koteloa avattaessa &amp; yhdistettäessä</string>
-    <string name="upgrade_benefit_widgets">Aloitusnäytön widgetit</string>
-    <string name="upgrade_benefit_device_settings">Laitteiden lisäasetukset</string>
-    <string name="upgrade_benefit_device_controls">Laitteen ohjaimet — melu, varret ja muuta</string>
-    <string name="upgrade_benefit_support">Tue kehittäjää</string>
-    <string name="upgrade_benefit_disclaimer">Ominaisuuksien saatavuus riippuu kuulokkeistasi ja laitteestasi.</string>
     <string name="settings_monitor_connected_notification_label">Lisäilmoitus</string>
     <string name="settings_monitor_connected_notification_description">Näyttää toisen ilmoituksen, joka näkyy vain laitteen ollessa yhteydessä. Kun tämä on käytössä, voit piilottaa pysyvän \"Ei laitteita\" -ilmoituksen: poista \"Laitteen tila\" -kategoria käytöstä CAPodin Android-ilmoitusasetuksissa.</string>
     <string name="settings_keep_notification_after_disconnect_label">Säilytä ilmoitus yhteyden katkaisun jälkeen</string>

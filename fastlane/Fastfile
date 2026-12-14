@@ -20,36 +20,6 @@ platform :android do
   	#ensure_git_status_clean
   end
 
-  lane :beta do
-    gradle(task: 'clean bundleGplayBeta')
-    sh "bash ./remove_unsupported_languages.sh"
-  	supply(
-        track: 'beta',
-        rollout: '1.0',
-        package_name: 'eu.darken.capod',
-        skip_upload_changelogs: 'false',
-        skip_upload_apk: 'true',
-        skip_upload_images: 'true',
-        skip_upload_screenshots: 'true',
-        skip_upload_metadata: 'true',
-  	)
-  end
-
-  lane :production do
-    gradle(task: 'clean bundleGplayRelease')
-    sh "bash ./remove_unsupported_languages.sh"
-    supply(
-        track: 'beta',
-        rollout: '1.0',
-        package_name: 'eu.darken.capod',
-        skip_upload_changelogs: 'false',
-        skip_upload_apk: 'true',
-        skip_upload_images: 'true',
-        skip_upload_screenshots: 'true',
-        skip_upload_metadata: 'true',
-    )
-  end
-
   lane :listing_only do
     sh "bash ./remove_unsupported_languages.sh"
     supply(

@@ -20,14 +20,6 @@
     <string name="general_example_label">Ex.: %s</string>
     <string name="upgrade_capod_label">Actualizați CAPod</string>
     <string name="upgrade_capod_description">Obțineți funcții suplimentare și sprijiniți dezvoltatorul.</string>
-    <string name="upgrade_benefit_themes">Personalizare temă</string>
-    <string name="upgrade_benefit_autoplay">Redare automată și pauză automată</string>
-    <string name="upgrade_benefit_popups">Fereastră pop-up la deschiderea husă și conectare</string>
-    <string name="upgrade_benefit_widgets">Widgeturi ecran principal</string>
-    <string name="upgrade_benefit_device_settings">Setări avansate dispozitiv</string>
-    <string name="upgrade_benefit_device_controls">Controale dispozitiv &#8212; zgomot, tije &amp; altele</string>
-    <string name="upgrade_benefit_support">Susțineți dezvoltatorul</string>
-    <string name="upgrade_benefit_disclaimer">Disponibilitatea funcțiilor depinde de căștile și dispozitivul dvs.</string>
     <string name="settings_monitor_connected_notification_label">Notificare suplimentară</string>
     <string name="settings_monitor_connected_notification_description">Afișează a doua notificare care apare doar atunci când un dispozitiv este conectat. Cu această opțiune activată, poți ascunde notificarea permanentă „Niciun dispozitiv”: dezactivează categoria „Starea dispozitivului” din setările de notificări ale Android pentru CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Păstrează notificarea după deconectare</string>

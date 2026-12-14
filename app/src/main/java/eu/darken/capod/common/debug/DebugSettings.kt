@@ -6,7 +6,6 @@ import androidx.datastore.preferences.SharedPreferencesMigration
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStore
 import dagger.hilt.android.qualifiers.ApplicationContext
-import eu.darken.capod.common.BuildConfigWrap
 import eu.darken.capod.common.datastore.createValue
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -25,7 +24,7 @@ class DebugSettings @Inject constructor(
 
     val isAutoReportingEnabled = dataStore.createValue(
         key = "debug.bugreport.automatic.enabled",
-        // Reporting is opt-out for gplay, and opt-in for github builds
-        defaultValue = BuildConfigWrap.FLAVOR == BuildConfigWrap.Flavor.GPLAY
+        // Reporting is opt-in
+        defaultValue = false,
     )
 }

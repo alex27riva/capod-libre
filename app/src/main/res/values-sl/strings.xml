@@ -20,14 +20,6 @@
     <string name="general_example_label">Npr.: %s</string>
     <string name="upgrade_capod_label">Nadgradi CAPod</string>
     <string name="upgrade_capod_description">Pridobite dodatne funkcije in podprite razvijalca.</string>
-    <string name="upgrade_benefit_themes">Prilagajanje teme</string>
-    <string name="upgrade_benefit_autoplay">Samodejno predvajanje in zaustavitev</string>
-    <string name="upgrade_benefit_popups">Pojavno okno ob odprtju ohišja in povezavi</string>
-    <string name="upgrade_benefit_widgets">Gradniki na začetnem zaslonu</string>
-    <string name="upgrade_benefit_device_settings">Napredne nastavitve naprave</string>
-    <string name="upgrade_benefit_device_controls">Upravljanje naprave &#8212; hrup, stebla &amp; več</string>
-    <string name="upgrade_benefit_support">Podpri razvijalca</string>
-    <string name="upgrade_benefit_disclaimer">Razpoložljivost funkcij je odvisna od vaših slušalk in naprave.</string>
     <string name="settings_monitor_connected_notification_label">Dodatno obvestilo</string>
     <string name="settings_monitor_connected_notification_description">Prikaže drugo obvestilo, ki se pojavi samo, ko je naprava povezana. Če je to vklopljeno, lahko skriješ trajno obvestilo »Ni naprav«: v Androidovih nastavitvah obvestil za CAPod izklopi kategorijo »Stanje naprave«.</string>
     <string name="settings_keep_notification_after_disconnect_label">Ohrani obvestilo po prekinitvi povezave</string>

@@ -12,7 +12,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 LOCALES_FILE="$PROJECT_DIR/app/src/screenshotTest/kotlin/eu/darken/capod/screenshots/PlayStoreLocales.kt"
-REF_DIR="$PROJECT_DIR/app/src/screenshotTestGplayDebug/reference"
+REF_DIR="$PROJECT_DIR/app/src/screenshotTestFossDebug/reference"
 
 # Default batch size — 2 locales × 7 composables = 14 renders per batch.
 # Kept small to avoid layoutlib OOM (leaks ~10MB per rendered image at 1080p).
@@ -200,7 +200,7 @@ for (( batch=0; batch < NUM_BATCHES; batch++ )); do
 
     # Run screenshot generation
     echo "Generating screenshots..."
-    if ! ./gradlew updateGplayDebugScreenshotTest --no-daemon 2>&1; then
+    if ! ./gradlew updateFossDebugScreenshotTest --no-daemon 2>&1; then
         echo "ERROR: Batch $batch_num failed! Check output above."
         echo "Generated images so far are preserved in: $REF_DIR"
         exit 1

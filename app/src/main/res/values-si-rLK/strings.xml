@@ -20,14 +20,6 @@
     <string name="general_example_label">උදා: %s</string>
     <string name="upgrade_capod_label">CAPod යාවත්කාලීන කරන්න</string>
     <string name="upgrade_capod_description">අමතර විශේෂාංග ලබාගෙන සංවර්ධකයාට සහාය වන්න.</string>
-    <string name="upgrade_benefit_themes">තේමා අභිරුචිකරණය</string>
-    <string name="upgrade_benefit_autoplay">ස්වයංක්‍රීය ධාවනය සහ ස්වයංක්‍රීය විරාමය</string>
-    <string name="upgrade_benefit_popups">කේස් විවෘත කිරීමේ සහ සම්බන්ධතාවයේ පොප්අප්</string>
-    <string name="upgrade_benefit_widgets">මුල් පිටු තිර විජට්</string>
-    <string name="upgrade_benefit_device_settings">උසස් උපාංග සැකසුම්</string>
-    <string name="upgrade_benefit_device_controls">උපාංග පාලන &#8212; ශබ්දය, කද &amp; තවත්</string>
-    <string name="upgrade_benefit_support">සංවර්ධකයාට සහාය දෙන්න</string>
-    <string name="upgrade_benefit_disclaimer">විශේෂාංග ලබා ගෙඳීමේ හැකියාව ඔබේ හෙඩ්ෆෝන් සහ උපාංගය මත රෞදා පවතී.</string>
     <string name="settings_monitor_connected_notification_label">අමතර දැනුම්දීම</string>
     <string name="settings_monitor_connected_notification_description">උපාංගයක් සම්බන්ධව ඇති විට පමණක් දිස්වන දෙවන දැනුම්දීමක් පෙන්වයි. මෙය ක්‍රියාත්මක කිරීමෙන්, ස්ථිර \"උපාංග නැත\" දැනුම්දීම සඟවා ගත හැක: CAPod සඳහා Android හි දැනුම්දීම් සැකසීම් තුළ \"උපාංග තත්ත්වය\" කාණ්ඩය අක්‍රිය කරන්න.</string>
     <string name="settings_keep_notification_after_disconnect_label">විසන්ධි වූ පසු දැනුම්දීම තබන්න</string>

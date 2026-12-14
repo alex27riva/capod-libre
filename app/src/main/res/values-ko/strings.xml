@@ -20,14 +20,6 @@
     <string name="general_example_label">예: %s</string>
     <string name="upgrade_capod_label">CAPod 업그레이드</string>
     <string name="upgrade_capod_description">추가 기능을 받고 개발자를 지원하세요.</string>
-    <string name="upgrade_benefit_themes">테마 사용자 지정</string>
-    <string name="upgrade_benefit_autoplay">자동 재생 &amp; 자동 일시정지</string>
-    <string name="upgrade_benefit_popups">케이스 열기 &amp; 연결 시 팝업</string>
-    <string name="upgrade_benefit_widgets">홈 화면 위젯</string>
-    <string name="upgrade_benefit_device_settings">고급 기기 설정</string>
-    <string name="upgrade_benefit_device_controls">기기 제어 &#8212; 소음, 스템 &amp; 기타</string>
-    <string name="upgrade_benefit_support">개발자 지원</string>
-    <string name="upgrade_benefit_disclaimer">기능 사용 가능 여부는 헤드폰 및 기기에 따라 다릅니다.</string>
     <string name="settings_monitor_connected_notification_label">추가 알림</string>
     <string name="settings_monitor_connected_notification_description">기기가 연결되어 있을 때만 나타나는 두 번째 알림을 표시합니다. 이 옵션을 켜면 \"기기 없음\"이라는 영구 알림을 숨길 수 있습니다. Android 설정에서 CAPod의 알림 설정 중 \"기기 상태\" 카테고리를 비활성화 하세요.</string>
     <string name="settings_keep_notification_after_disconnect_label">연결 해제 후에도 알림 유지하기</string>

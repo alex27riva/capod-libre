@@ -20,14 +20,6 @@
     <string name="general_example_label">Es.: %s</string>
     <string name="upgrade_capod_label">Aggiorna CAPod</string>
     <string name="upgrade_capod_description">Ottieni funzionalità aggiuntive e supporta lo sviluppatore.</string>
-    <string name="upgrade_benefit_themes">Personalizzazione tema</string>
-    <string name="upgrade_benefit_autoplay">Riproduzione automatica e pausa automatica</string>
-    <string name="upgrade_benefit_popups">Popup all\'apertura della custodia e alla connessione</string>
-    <string name="upgrade_benefit_widgets">Widget della schermata home</string>
-    <string name="upgrade_benefit_device_settings">Impostazioni avanzate dispositivo</string>
-    <string name="upgrade_benefit_device_controls">Controlli dispositivo &#8212; rumore, steli &amp; altro</string>
-    <string name="upgrade_benefit_support">Supporta lo sviluppatore</string>
-    <string name="upgrade_benefit_disclaimer">La disponibilità delle funzioni dipende dalle cuffie e dal dispositivo.</string>
     <string name="settings_monitor_connected_notification_label">Notifica aggiuntiva</string>
     <string name="settings_monitor_connected_notification_description">Mostra una seconda notifica che appare solo mentre un dispositivo è connesso. Con questa opzione attiva, puoi nascondere la notifica permanente \"Nessun dispositivo\": disattiva la categoria \"Stato del dispositivo\" nelle impostazioni di notifica di Android per CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Mantieni notifica dopo la disconnessione</string>

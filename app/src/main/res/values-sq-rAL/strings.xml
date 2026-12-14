@@ -20,14 +20,6 @@
     <string name="general_example_label">P.sh.: %s</string>
     <string name="upgrade_capod_label">Përmirëso CAPod</string>
     <string name="upgrade_capod_description">Merr veçori shtesë dhe mbështet zhvilluesin.</string>
-    <string name="upgrade_benefit_themes">Personalizimi i temës</string>
-    <string name="upgrade_benefit_autoplay">Auto-luaj &amp; auto-pauzë</string>
-    <string name="upgrade_benefit_popups">Dritare kërcyese kur hapet kuti &amp; lidhja</string>
-    <string name="upgrade_benefit_widgets">Miniaplikacionet e ekranit kryesor</string>
-    <string name="upgrade_benefit_device_settings">Cilësimet e avancuara të pajisjes</string>
-    <string name="upgrade_benefit_device_controls">Kontrollet e pajisjes &#8212; zhurma, bishtat &amp; më shumë</string>
-    <string name="upgrade_benefit_support">Mbështet zhvilluesin</string>
-    <string name="upgrade_benefit_disclaimer">Disponueshmeria e funksionit varet nga kufjet dhe pajisja juaj.</string>
     <string name="settings_monitor_connected_notification_label">Njoftim shtesë</string>
     <string name="settings_monitor_connected_notification_description">Shfaq një njoftim të dytë që shfaqet vetëm kur një pajisje është e lidhur. Kur kjo është aktive, mund të fshehësh njoftimin e përhershëm \"Asnjë pajisje\": çaktivizo kategorinë \"Statusi i pajisjes\" në cilësimet e njoftimeve të Android-it për CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Mbaj njoftimin pas shkëputjes</string>

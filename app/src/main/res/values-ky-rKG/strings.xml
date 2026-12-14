@@ -20,14 +20,6 @@
     <string name="general_example_label">Мис.: %s</string>
     <string name="upgrade_capod_label">CAPod жаңыртуу</string>
     <string name="upgrade_capod_description">Кошумча функцияларды алыңыз жана иштеп чыгуучуну колдоңуз.</string>
-    <string name="upgrade_benefit_themes">Темаларды ыңгайлаштыруу</string>
-    <string name="upgrade_benefit_autoplay">Авто-ойнотуу &amp; авто-токтотуу</string>
-    <string name="upgrade_benefit_popups">Кутуча ачылганда &amp; туташканда калкыма терезе</string>
-    <string name="upgrade_benefit_widgets">Башкы экран виджеттери</string>
-    <string name="upgrade_benefit_device_settings">Өнүккөн түзмөк жөндөөлөрү</string>
-    <string name="upgrade_benefit_device_controls">Түзмөк башкаруулары — ызы-чуу, таяныч жана башка</string>
-    <string name="upgrade_benefit_support">Иштеп чыгуучуну колдоо</string>
-    <string name="upgrade_benefit_disclaimer">Функцияларды колдонуу мүмкүнчүлүгү куулак кабыңызга жана түзмөгүңүзгө жараша болот.</string>
     <string name="settings_monitor_connected_notification_label">Кошумча билдирүү</string>
     <string name="settings_monitor_connected_notification_description">Түзмөк туташканда гана көрүнүүчү экинчи билдирүүнү көрсөтөт. Бул күйгүзүлгөндө туруктуу \"Түзмөктөр жок\" билдирүүсүн жашыра аласыз: Android\'дын CAPod үчүн билдирүү жөндөөлөрүндө \"Түзмөк абалы\" категориясын өчүрүңүз.</string>
     <string name="settings_keep_notification_after_disconnect_label">Ажыратылгандан кийин билдирүүнү сактоо</string>

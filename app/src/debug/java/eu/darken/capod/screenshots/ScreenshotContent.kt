@@ -91,7 +91,7 @@ internal fun DashboardContent(showAap: Boolean = false) = PreviewWrapper {
                 MockPodDataProvider.profile("My AirPods Pro", PodModel.AIRPODS_PRO2),
                 MockPodDataProvider.profile("AirPods Max", PodModel.AIRPODS_MAX),
             ),
-            upgradeInfo = MockPodDataProvider.gplayInfo(isPro = true),
+            upgradeInfo = MockPodDataProvider.fossInfo(isPro = true),
             showUnmatchedDevices = false,
             batteryEstimates = estimates,
         ),

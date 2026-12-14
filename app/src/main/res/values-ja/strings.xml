@@ -20,14 +20,6 @@
     <string name="general_example_label">例: %s</string>
     <string name="upgrade_capod_label">CAPodをアップグレード</string>
     <string name="upgrade_capod_description">追加機能を入手し、開発者をサポートします。</string>
-    <string name="upgrade_benefit_themes">テーマのカスタマイズ</string>
-    <string name="upgrade_benefit_autoplay">自動再生 &amp; 自動一時停止</string>
-    <string name="upgrade_benefit_popups">ケースオープン &amp; 接続時のポップアップ</string>
-    <string name="upgrade_benefit_widgets">ホーム画面ウィジェット</string>
-    <string name="upgrade_benefit_device_settings">詳細なデバイス設定</string>
-    <string name="upgrade_benefit_device_controls">デバイスコントロール &#8212; ノイズ、ステムおよびその他</string>
-    <string name="upgrade_benefit_support">開発者を支援する</string>
-    <string name="upgrade_benefit_disclaimer">機能の利用可能性はヘッドフォンとデバイスによって異なります。</string>
     <string name="settings_monitor_connected_notification_label">追加通知</string>
     <string name="settings_monitor_connected_notification_description">デバイスが接続されている間だけ表示される2番目の通知を表示します。この設定をオンにすると、常に表示される「デバイスなし」通知を非表示にできます。Androidの通知設定でCAPodの「デバイスステータス」カテゴリをオフにしてください。</string>
     <string name="settings_keep_notification_after_disconnect_label">切断後も通知を維持</string>

@@ -20,14 +20,6 @@
     <string name="general_example_label">Hal.: %s</string>
     <string name="upgrade_capod_label">I-upgrade ang CAPod</string>
     <string name="upgrade_capod_description">Kumuha ng mga karagdagang feature at suportahan ang developer.</string>
-    <string name="upgrade_benefit_themes">Pag-customize ng tema</string>
-    <string name="upgrade_benefit_autoplay">Auto-play &amp; auto-pause</string>
-    <string name="upgrade_benefit_popups">Popup sa pagbubukas ng case &amp; koneksyon</string>
-    <string name="upgrade_benefit_widgets">Mga widget ng home screen</string>
-    <string name="upgrade_benefit_device_settings">Mga advanced na setting ng device</string>
-    <string name="upgrade_benefit_device_controls">Mga kontrol ng device &#8212; ingay, stem at iba pa</string>
-    <string name="upgrade_benefit_support">Suportahan ang developer</string>
-    <string name="upgrade_benefit_disclaimer">Ang availability ng feature ay depende sa iyong headphones at device.</string>
     <string name="settings_monitor_connected_notification_label">Karagdagang notipikasyon</string>
     <string name="settings_monitor_connected_notification_description">Nagpapakita ng pangalawang notification na lumalabas lamang habang konektado ang isang device. Kapag ito ay naka-on, maaari mong itago ang permanenteng \"Walang mga device\" notification: i-off ang kategorya \"Device status\" sa Android notification settings ng CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Panatilihin ang notipikasyon pagkatapos mag-disconnect</string>

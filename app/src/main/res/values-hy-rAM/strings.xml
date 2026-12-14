@@ -20,14 +20,6 @@
     <string name="general_example_label">Օրինակ՝ %s</string>
     <string name="upgrade_capod_label">Թարմացնել CAPod-ը</string>
     <string name="upgrade_capod_description">Ստացեք լրացուցիչ հնարավորություններ և աջակցեք մշակողին։</string>
-    <string name="upgrade_benefit_themes">Թեմայի հարմարեցում</string>
-    <string name="upgrade_benefit_autoplay">Ավտոնվագում &amp; ավտոդադար</string>
-    <string name="upgrade_benefit_popups">Թռուցիկ՝ պատյան բացելիս &amp; կապվելիս</string>
-    <string name="upgrade_benefit_widgets">Գլխավոր էկրանի վիջեթներ</string>
-    <string name="upgrade_benefit_device_settings">Սառքի լրացկին կառավարումներ</string>
-    <string name="upgrade_benefit_device_controls">Սառքի կառավարում &#8212; աղմուկ, կոթ &amp; այլ</string>
-    <string name="upgrade_benefit_support">Աջակցե՛ք մշակողին</string>
-    <string name="upgrade_benefit_disclaimer">Հնարավորության հասանելիությունը կախվի խուխիչին ու սառքից</string>
     <string name="settings_monitor_connected_notification_label">Լրացուցիչ ծանուցում</string>
     <string name="settings_monitor_connected_notification_description">Ցուցադրում է երկրորդ ծանուցում, որը երևում է միայն սարքը միացած ժամանակ։ Եթե սա միացված է, մշտական «Սարքեր չկան» ծանուցումը կարող ես թաքցնել՝ CAPod-ի համար Android-ի ծանուցումների կարգավորումներում անջատելով «Սարքի կարգավիճակ» կատեգորիան։</string>
     <string name="settings_keep_notification_after_disconnect_label">Պահել ծանուցումը անջատումից հետո</string>

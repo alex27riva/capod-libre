@@ -20,14 +20,6 @@
     <string name="general_example_label">Напрыклад: %s</string>
     <string name="upgrade_capod_label">Абнавіць CAPod</string>
     <string name="upgrade_capod_description">Атрымайце дадатковыя функцыі і падтрымайце распрацоўшчыка.</string>
-    <string name="upgrade_benefit_themes">Наладка тэм</string>
-    <string name="upgrade_benefit_autoplay">Аўтаматычнае прайграванне і паўза</string>
-    <string name="upgrade_benefit_popups">Усплывальнае акно пры адкрыцці скрынкі і падключэнні</string>
-    <string name="upgrade_benefit_widgets">Віджэты галоўнага экрана</string>
-    <string name="upgrade_benefit_device_settings">Пашыраныя налады прылады</string>
-    <string name="upgrade_benefit_device_controls">Кіраванне прыладай &#8212; шум, ножкі &amp; іншае</string>
-    <string name="upgrade_benefit_support">Падтрымаць распрацоўшчыка</string>
-    <string name="upgrade_benefit_disclaimer">Даступнасць функцый залежыць ад вашых навушнікаў і прылады.</string>
     <string name="settings_monitor_connected_notification_label">Дадатковае апавяшчэнне</string>
     <string name="settings_monitor_connected_notification_description">Паказвае другое паведамленне, якое з\'яўляецца толькі калі прылада падключана. Калі гэта ўключана, можаш схаваць пастаянны паведамленне «Прыладаў не знойдзена»: адключы катэгорыю «Статус прылады» у параметрах паведамленняў Android для CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Захаваць апавяшчэнне пасля адключэння</string>

@@ -20,14 +20,6 @@
     <string name="general_example_label">Напр.: %s</string>
     <string name="upgrade_capod_label">Оновити CAPod</string>
     <string name="upgrade_capod_description">Отримайте додаткові функції та підтримайте розробника.</string>
-    <string name="upgrade_benefit_themes">Налаштування теми</string>
-    <string name="upgrade_benefit_autoplay">Автовідтворення та автопауза</string>
-    <string name="upgrade_benefit_popups">Спливаюче вікно при відкритті футляра та підключенні</string>
-    <string name="upgrade_benefit_widgets">Віджети головного екрана</string>
-    <string name="upgrade_benefit_device_settings">Розширені налаштування пристрою</string>
-    <string name="upgrade_benefit_device_controls">Керування пристроєм &#8212; шум, ніжки &amp; більше</string>
-    <string name="upgrade_benefit_support">Підтримати розробника</string>
-    <string name="upgrade_benefit_disclaimer">Доступність функцій залежить від ваших навушників та пристрою.</string>
     <string name="settings_monitor_connected_notification_label">Додаткове сповіщення</string>
     <string name="settings_monitor_connected_notification_description">Показує додаткове сповіщення, яке з\'являється тільки, коли пристрій підключено. Якщо це увімкнути, можна приховати постійне сповіщення «Немає пристроїв»: вимкнути категорію «Статус пристрою» в налаштуваннях сповіщень Android для CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Залишати сповіщення після відключення</string>

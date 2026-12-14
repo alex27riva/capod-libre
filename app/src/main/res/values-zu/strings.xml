@@ -20,14 +20,6 @@
     <string name="general_example_label">Isib.: %s</string>
     <string name="upgrade_capod_label">Thuthukisa i-CAPod</string>
     <string name="upgrade_capod_description">Thola izici ezengeziwe futhi usekele unjiniyela.</string>
-    <string name="upgrade_benefit_themes">Ukuhlelwa kwetheme</string>
-    <string name="upgrade_benefit_autoplay">Ukudlala ngokwezinhlelo &amp; ukumisa ngokwezinhlelo</string>
-    <string name="upgrade_benefit_popups">Ividiyo yokuvula indwangu &amp; ukuxhuma</string>
-    <string name="upgrade_benefit_widgets">Amawijethi esikrini sasekhaya</string>
-    <string name="upgrade_benefit_device_settings">Izilungiselelo ezithuthukisiwe zedivayisi</string>
-    <string name="upgrade_benefit_device_controls">Izilawuli zedivayisi &#8212; umsindo, izipini &amp; okunye</string>
-    <string name="upgrade_benefit_support">Seka umqambi</string>
-    <string name="upgrade_benefit_disclaimer">Ukutholakala kwezici kuncike ezindlebezaneni zakho nasedivayisini.</string>
     <string name="settings_monitor_connected_notification_label">Isaziso esengeziwe</string>
     <string name="settings_monitor_connected_notification_description">Kubonisa isaziso sesibili esivela kuphela uma idivayisi ixhunyiwe. Uma lokhu kuvuliwe, ungakwazi ukufihla isaziso esihlala njalo esithi \"Azikho amadivayisi\": vala isigaba esithi \"Isimo Sedivayisi\" ezilungiselelweni zezaziso ze-Android ze-CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Gcina isaziso ngemva kokunqamuka</string>

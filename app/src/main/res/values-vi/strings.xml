@@ -20,14 +20,6 @@
     <string name="general_example_label">Ví dụ: %s</string>
     <string name="upgrade_capod_label">Nâng cấp CAPod</string>
     <string name="upgrade_capod_description">Nhận các tính năng bổ sung và hỗ trợ nhà phát triển.</string>
-    <string name="upgrade_benefit_themes">Tùy chỉnh giao diện</string>
-    <string name="upgrade_benefit_autoplay">Tự động phát &amp; tự động tạm dừng</string>
-    <string name="upgrade_benefit_popups">Cửa sổ bật lên khi mở hộp &amp; kết nối</string>
-    <string name="upgrade_benefit_widgets">Widget màn hình chính</string>
-    <string name="upgrade_benefit_device_settings">Cài đặt thiết bị nâng cao</string>
-    <string name="upgrade_benefit_device_controls">Điều khiển thiết bị &#8212; tiếng ồn, thân tai nghe &amp; nhiều hơn</string>
-    <string name="upgrade_benefit_support">Hỗ trợ nhà phát triển</string>
-    <string name="upgrade_benefit_disclaimer">Tính năng khả dụng tùy thuộc vào tai nghe và thiết bị của bạn.</string>
     <string name="settings_monitor_connected_notification_label">Thông báo bổ sung</string>
     <string name="settings_monitor_connected_notification_description">Hiển thị một thông báo thứ hai chỉ xuất hiện khi có thiết bị đang kết nối. Khi bật tùy chọn này, bạn có thể ẩn thông báo \"Không có thiết bị\" thường trực: tắt danh mục \"Trạng thái thiết bị\" trong phần cài đặt thông báo của CAPod trên Android.</string>
     <string name="settings_keep_notification_after_disconnect_label">Giữ thông báo sau khi ngắt kết nối</string>

@@ -20,14 +20,6 @@
     <string name="general_example_label">Nümunə: %s</string>
     <string name="upgrade_capod_label">CAPod-u yenilə</string>
     <string name="upgrade_capod_description">Əlavə funksiyalar əldə edin və tərtibatçını dəstəkləyin.</string>
-    <string name="upgrade_benefit_themes">Tema fərdiləşdirməsi</string>
-    <string name="upgrade_benefit_autoplay">Avtomatik oynat və avtomatik dayandır</string>
-    <string name="upgrade_benefit_popups">Qutunu açarkən və qoşulduqda açılan pəncərə</string>
-    <string name="upgrade_benefit_widgets">Ana ekran vidcetləri</string>
-    <string name="upgrade_benefit_device_settings">Qabaqcıl cihaz parametrləri</string>
-    <string name="upgrade_benefit_device_controls">Cihaz idarəetmələri &#8212; səs, gövdə və daha çoxu</string>
-    <string name="upgrade_benefit_support">Tərtibatçıya dəstək ol</string>
-    <string name="upgrade_benefit_disclaimer">Funksiya mövcudluğu qulaqlıqlarınıza və cihaza bağlıdır.</string>
     <string name="settings_monitor_connected_notification_label">Əlavə bildiriş</string>
     <string name="settings_monitor_connected_notification_description">Cihaz qoşulu olduğu zaman görünən ikinci bir bildirişi göstərir. Bu seçeneği aktiv tutduğunda, daimi \"Cihaz yoxdur\" bildirişini gizlətə bilərsən: Android-in CAPod üçün bildirişlər ayarlarında \"Cihaz statusu\" kateqoriyasını söndür.</string>
     <string name="settings_keep_notification_after_disconnect_label">Ayrıldıqdan sonra bildirişi saxla</string>

@@ -20,14 +20,6 @@
     <string name="general_example_label">zB: %s</string>
     <string name="upgrade_capod_label">Verbesser CAPod</string>
     <string name="upgrade_capod_description">Erhalte zusätzliche Funktionen und unterstütze den Entwickler.</string>
-    <string name="upgrade_benefit_themes">Design-Anpassung</string>
-    <string name="upgrade_benefit_autoplay">Automatische Wiedergabe &amp; automatisches Pausieren</string>
-    <string name="upgrade_benefit_popups">Popup beim Öffnen des Cases &amp; bei Verbindung</string>
-    <string name="upgrade_benefit_widgets">Startbildschirm-Widgets</string>
-    <string name="upgrade_benefit_device_settings">Erweiterte Geräteeinstellungen</string>
-    <string name="upgrade_benefit_device_controls">Gerätesteuerung — Geräusche, Stifte &amp; mehr</string>
-    <string name="upgrade_benefit_support">Entwickler unterstützen</string>
-    <string name="upgrade_benefit_disclaimer">Die Verfügbarkeit der Funktionen hängt von Ihren Kopfhörern und Ihrem Gerät ab.</string>
     <string name="settings_monitor_connected_notification_label">Zusätzliche Benachrichtigung</string>
     <string name="settings_monitor_connected_notification_description">Zeigt eine zweite Benachrichtigung an, die nur angezeigt wird, während ein Gerät verbunden ist. Damit kannst du die dauerhafte Benachrichtigung „Keine Geräte“ ausblenden: Deaktiviere in den Android-Benachrichtigungseinstellungen für CAPod die Kategorie „Gerätestatus“.</string>
     <string name="settings_keep_notification_after_disconnect_label">Benachrichtigung nach Trennung beibehalten</string>

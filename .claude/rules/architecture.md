@@ -49,11 +49,11 @@ The stack under `pods/core/apple/aap/` splits into `protocol/` (pure data) and `
 state machine). The glue in `monitor/core/aap/` wires it into the foreground service and persists
 learned settings and session keys across restarts.
 
-## FOSS is not "always pro"
+## FOSS is always pro
 
-`UpgradeRepo` has two flavor implementations. `UpgradeControlFoss` starts users at `isPro = false`
-and only persists the pro flag after `upgrade()` is called via the local sponsor flow. Do not assume
-the FOSS flavor bypasses pro gating.
+The only `UpgradeRepo` implementation, `UpgradeRepoFoss`, emits a constant settled `isPro = true`.
+The Pro gates in shared code (`isProForUi`, `isProSettled`, the inline "hard-locked" checks) stay in
+place and simply always pass; the upgrade route only shows an "all features unlocked" page.
 
 ## Navigation is mid-migration
 

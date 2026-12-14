@@ -20,14 +20,6 @@
     <string name="general_example_label">ตัวอย่าง: %s</string>
     <string name="upgrade_capod_label">อัปเกรด CAPod</string>
     <string name="upgrade_capod_description">รับคุณสมบัติเพิ่มเติมและสนับสนุนนักพัฒนา</string>
-    <string name="upgrade_benefit_themes">การปรับแต่งธีม</string>
-    <string name="upgrade_benefit_autoplay">เล่นอัตโนมัติและหยุดชั่วคราวอัตโนมัติ</string>
-    <string name="upgrade_benefit_popups">ป๊อปอัปเมื่อเปิดเคสและเชื่อมต่อ</string>
-    <string name="upgrade_benefit_widgets">วิดเจ็ตหน้าจอหลัก</string>
-    <string name="upgrade_benefit_device_settings">การตั้งค่าอุปกรณ์ขั้นสูง</string>
-    <string name="upgrade_benefit_device_controls">การควบคุมอุปกรณ์ — เสียง, ก้าน และอื่นๆ</string>
-    <string name="upgrade_benefit_support">สนับสนุนนักพัฒนา</string>
-    <string name="upgrade_benefit_disclaimer">การใช้งานคุณสมบัติขึ้นอยู่กับหูฟังและอุปกรณ์ของคุณ</string>
     <string name="settings_monitor_connected_notification_label">การแจ้งเตือนเพิ่มเติม</string>
     <string name="settings_monitor_connected_notification_description">แสดงการแจ้งเตือนที่สองซึ่งปรากฏเฉพาะเมื่อมีการเชื่อมต่ออุปกรณ์เท่านั้น เมื่อเปิดใช้งานตัวเลือกนี้ คุณสามารถซ่อนการแจ้งเตือน \"ไม่มีอุปกรณ์\" ที่แสดงตลอดเวลาได้ โดยปิดหมวดหมู่ \"สถานะอุปกรณ์\" ในการตั้งค่าการแจ้งเตือนของ CAPod บน Android</string>
     <string name="settings_keep_notification_after_disconnect_label">คงการแจ้งเตือนหลังตัดการเชื่อมต่อ</string>

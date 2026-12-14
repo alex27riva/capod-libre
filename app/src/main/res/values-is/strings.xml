@@ -20,14 +20,6 @@
     <string name="general_example_label">T.d.: %s</string>
     <string name="upgrade_capod_label">Uppfæra CAPod</string>
     <string name="upgrade_capod_description">Fáðu viðbótareiginleika og styrktu þróunaraðilann.</string>
-    <string name="upgrade_benefit_themes">Sérsniðið þema</string>
-    <string name="upgrade_benefit_autoplay">Sjálfvirk spilun og hlé</string>
-    <string name="upgrade_benefit_popups">Sprettigluggi við opnun hulsins og tengingu</string>
-    <string name="upgrade_benefit_widgets">Heimaskjáviðbætur</string>
-    <string name="upgrade_benefit_device_settings">Tæki stillingar (avanó)</string>
-    <string name="upgrade_benefit_device_controls">Tækistjórn &#8212; hávaði, stikur &amp; fleira</string>
-    <string name="upgrade_benefit_support">Styðja þróunarmann</string>
-    <string name="upgrade_benefit_disclaimer">Tilð eiginleika fer eftir hæðlykkjum þínum og tæki.</string>
     <string name="settings_monitor_connected_notification_label">Auka tilkynning</string>
     <string name="settings_monitor_connected_notification_description">Sýnir aukalegri tilkynningu sem birtist aðeins meðan tæki er tengt. Með þessu virku geturðu falið varanlegu tilkynninguna \"Engin tæki\": slökktu á flokknum \"Staða tækis\" í tilkynningastillingum Android fyrir CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Halda tilkynningu eftir aftengi</string>

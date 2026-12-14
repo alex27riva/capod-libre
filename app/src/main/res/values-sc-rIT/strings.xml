@@ -20,14 +20,6 @@
     <string name="general_example_label">Es.: %s</string>
     <string name="upgrade_capod_label">Agioma CAPod</string>
     <string name="upgrade_capod_description">Otene funtziones agiuntivas e susteni s\'isvilupadore.</string>
-    <string name="upgrade_benefit_themes">Personalizzatzione de su tema</string>
-    <string name="upgrade_benefit_autoplay">Reprodutzione autom. e pausa autom.</string>
-    <string name="upgrade_benefit_popups">Popup a s\'apertùra de sa custodia e cullegamentu</string>
-    <string name="upgrade_benefit_widgets">Widget de sa pantalla printzipale</string>
-    <string name="upgrade_benefit_device_settings">Impostatziones avanzadas de su dispositivo</string>
-    <string name="upgrade_benefit_device_controls">Controlos de su dispositivo &#8212; rumoriu, fustos &amp; àteru</string>
-    <string name="upgrade_benefit_support">Sostèni su isviluppadore</string>
-    <string name="upgrade_benefit_disclaimer">Sa disponibilidade de sas funtziones dipendiat dae sos túmpanos e de su dispositivo.</string>
     <string name="settings_monitor_connected_notification_label">Notìfica extra</string>
     <string name="settings_monitor_connected_notification_description">Mustrat una notìfica extra cando unu dispositivu est cullegadu. Custu ti permitit de cuare sa notìfica permanente \"Perunu dispositivu\" disativende su canale \"Istadu de su dispositivu\".</string>
     <string name="settings_keep_notification_after_disconnect_label">Mantene sa notìfica a pustis de sa disconnexione</string>

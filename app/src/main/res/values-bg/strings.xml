@@ -20,14 +20,6 @@
     <string name="general_example_label">Напр.: %s</string>
     <string name="upgrade_capod_label">Надграждане на CAPod</string>
     <string name="upgrade_capod_description">Получете допълнителни функции и подкрепете разработчика.</string>
-    <string name="upgrade_benefit_themes">Персонализиране на тема</string>
-    <string name="upgrade_benefit_autoplay">Автоматично възпроизвеждане и пауза</string>
-    <string name="upgrade_benefit_popups">Изскачащ прозорец при отваряне на калъфа и свързване</string>
-    <string name="upgrade_benefit_widgets">Джаджи на началния екран</string>
-    <string name="upgrade_benefit_device_settings">Разширени настройки на устройството</string>
-    <string name="upgrade_benefit_device_controls">Контроли на устройството &#8212; шум, стебла &amp; още</string>
-    <string name="upgrade_benefit_support">Подкрепете разработчика</string>
-    <string name="upgrade_benefit_disclaimer">Наличността на функциите зависи от вашите слушалки и устройство.</string>
     <string name="settings_monitor_connected_notification_label">Допълнително известие</string>
     <string name="settings_monitor_connected_notification_description">Показва второ известие, което се появява само докато е свързано устройство. Когато е включено, можеш да скриеш постоянното известие „Няма устройства“: изключи категорията „Статус на устройството“ в настройките за известия на Android за CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Запази известието след прекъсване</string>

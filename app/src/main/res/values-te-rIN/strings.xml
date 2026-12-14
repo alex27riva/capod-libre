@@ -20,14 +20,6 @@
     <string name="general_example_label">ఉదా.: %s</string>
     <string name="upgrade_capod_label">CAPod నవీకరించు</string>
     <string name="upgrade_capod_description">అదనపు ఫీచర్లను పొందండి మరియు డెవలపర్‌కు మద్దతు ఇవ్వండి.</string>
-    <string name="upgrade_benefit_themes">థీమ్ కస్టమైజేషన్</string>
-    <string name="upgrade_benefit_autoplay">ఆటో-ప్లే &amp; ఆటో-పాజ్</string>
-    <string name="upgrade_benefit_popups">కేస్ తెరిచినప్పుడు &amp; కనెక్షన్‌పై పాప్‌అప్</string>
-    <string name="upgrade_benefit_widgets">హోమ్ స్క్రీన్ విడ్జెట్‌లు</string>
-    <string name="upgrade_benefit_device_settings">అధునాతన పరికర సెట్టింగ్‌లు</string>
-    <string name="upgrade_benefit_device_controls">పరికర నియంత్రణలు &#8212; నాయిస్, స్టెమ్‌లు &amp; మరిన్ని</string>
-    <string name="upgrade_benefit_support">డెవలపర్‌కు మద్దతు ఇవ్వండి</string>
-    <string name="upgrade_benefit_disclaimer">ఫీచర్ అందుబాటు మీ హెడ్‌ఫోన్‌లు మరియు పరికరంపై ఆధారపడి ఉంటుంది.</string>
     <string name="settings_monitor_connected_notification_label">అదనపు నోటిఫికేషన్</string>
     <string name="settings_monitor_connected_notification_description">పరికరం కనెక్ట్ అయి ఉన్నప్పుడు మాత్రమే కనిపించే రెండో నోటిఫికేషన్‌ను చూపిస్తుంది. దీన్ని ఆన్ చేస్తే, శాశ్వతంగా కనిపించే \"పరికరాలు లేవు\" నోటిఫికేషన్‌ను దాచవచ్చు: Android నోటిఫికేషన్ సెట్టింగ్‌లలో CAPod కోసం \"పరికర స్థితి\" వర్గాన్ని ఆఫ్ చేయి.</string>
     <string name="settings_keep_notification_after_disconnect_label">డిస్‌కనెక్ట్ తర్వాత నోటిఫికేషన్ ఉంచు</string>

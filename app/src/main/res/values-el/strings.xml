@@ -20,14 +20,6 @@
     <string name="general_example_label">Π.χ.: %s</string>
     <string name="upgrade_capod_label">Αναβάθμιση CAPod</string>
     <string name="upgrade_capod_description">Αποκτήστε πρόσθετες λειτουργίες και υποστηρίξτε τον προγραμματιστή.</string>
-    <string name="upgrade_benefit_themes">Προσαρμογή θέματος</string>
-    <string name="upgrade_benefit_autoplay">Αυτόματη αναπαραγωγή &amp; αυτόματη παύση</string>
-    <string name="upgrade_benefit_popups">Αναδυόμενο παράθυρο κατά το άνοιγμα θήκης &amp; σύνδεση</string>
-    <string name="upgrade_benefit_widgets">Γραφικά στοιχεία αρχικής οθόνης</string>
-    <string name="upgrade_benefit_device_settings">Προηγμένες ρυθμίσεις συσκευής</string>
-    <string name="upgrade_benefit_device_controls">Χειριστήρια συσκευής &#8212; θόρυβος, στελέχη &amp; άλλα</string>
-    <string name="upgrade_benefit_support">Υποστηρίξτε τον προγραμματιστή</string>
-    <string name="upgrade_benefit_disclaimer">Η διαθεσιμότητα λειτουργιών εξαρτάται από τα ακουστικά και τη συσκευή σας.</string>
     <string name="settings_monitor_connected_notification_label">Επιπλέον ειδοποίηση</string>
     <string name="settings_monitor_connected_notification_description">Εμφανίζει μια δεύτερη ειδοποίηση που εμφανίζεται μόνο όταν είναι συνδεδεμένη μια συσκευή. Με αυτό ενεργοποιημένο, μπορείς να κρύψεις τη μόνιμη ειδοποίηση \"Καμία συσκευή\": απενεργοποίησε την κατηγορία \"Κατάσταση συσκευής\" στις ρυθμίσεις ειδοποιήσεων του Android για το CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Διατήρηση ειδοποίησης μετά την αποσύνδεση</string>

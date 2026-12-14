@@ -20,14 +20,6 @@
     <string name="general_example_label">Bv.: %s</string>
     <string name="upgrade_capod_label">Gradeer CAPod op</string>
     <string name="upgrade_capod_description">Kry addisionele kenmerke en ondersteun die ontwikkelaar.</string>
-    <string name="upgrade_benefit_themes">Tema-aanpassing</string>
-    <string name="upgrade_benefit_autoplay">Outo-speel &amp; outo-pouseer</string>
-    <string name="upgrade_benefit_popups">Opspringvenster by kas oop &amp; verbinding</string>
-    <string name="upgrade_benefit_widgets">Tuisskerm-widgets</string>
-    <string name="upgrade_benefit_device_settings">Gevorderde toestel-instellings</string>
-    <string name="upgrade_benefit_device_controls">Toestelbeheer — geraas, stamme en meer</string>
-    <string name="upgrade_benefit_support">Ondersteun die ontwikkelaar</string>
-    <string name="upgrade_benefit_disclaimer">Kenmerkbeskikbaarheid hang af van jou oorfone en toestel.</string>
     <string name="settings_monitor_connected_notification_label">Ekstra kennisgewing</string>
     <string name="settings_monitor_connected_notification_description">Wys \'n tweede kennisgewing wat slegs verskyn terwyl \'n toestel gekoppel is. As dit aan is, kan jy die permanente \"Geen toestelle\"-kennisgewing wegsteek: skakel die \"Toestelstatus\"-kategorie in Android se kennisgewinginstellings vir CAPod af.</string>
     <string name="settings_keep_notification_after_disconnect_label">Hou kennisgewing ná ontkoppeling</string>

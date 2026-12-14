@@ -114,4 +114,4 @@ Restoring is the checkout's job otherwise: `screenshots_only` runs `remove_unsup
 - `PlayStoreLocales.kt` is temporarily rewritten per batch and restored via trap
 - Device spec: 1080x2400px @ 428 DPI (Pixel-class phone)
 - Uses `com.android.compose.screenshot` plugin v0.0.1-alpha13
-- Output: `app/src/screenshotTestGplayDebug/reference/`
+- Output: `app/src/screenshotTestFossDebug/reference/`

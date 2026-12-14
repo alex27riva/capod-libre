@@ -20,14 +20,6 @@
     <string name="general_example_label">Ex.: %s</string>
     <string name="upgrade_capod_label">Actualisar CAPod</string>
     <string name="upgrade_capod_description">Obtegnair funcziuns supplementaras e sustegnair il sviluppader.</string>
-    <string name="upgrade_benefit_themes">Persunalisaziun dal tema</string>
-    <string name="upgrade_benefit_autoplay">Start automatic &amp; pausa automatica</string>
-    <string name="upgrade_benefit_popups">Popup sin avrir il cais &amp; connexiun</string>
-    <string name="upgrade_benefit_widgets">Widgets sin l\'ècran principal</string>
-    <string name="upgrade_benefit_device_settings">Parameters avanzads da l\'apparat</string>
-    <string name="upgrade_benefit_device_controls">Controlla da l\'apparat — bumbac, tijas e dapli</string>
-    <string name="upgrade_benefit_support">Sustegnair il sviluppader</string>
-    <string name="upgrade_benefit_disclaimer">La disponibilitad da funcziuns dependa da tias ureglias e da tia app.</string>
     <string name="settings_monitor_connected_notification_label">Notificaziun supplementara</string>
     <string name="settings_monitor_connected_notification_description">Mussa ina segunda notificaziun che cumpara mo cur ch\'in apparat è connectà. Cun questa funcziun activada, pos zuppentar la notificaziun permanenta \"Nagins apparats\": deactivescha la categoria \"Status da l\'apparat\" en las configuraziuns da notificaziuns d\'Android per CAPod.</string>
     <string name="settings_keep_notification_after_disconnect_label">Mantegnair la notificaziun suenter la deconnexiun</string>

@@ -20,14 +20,6 @@
     <string name="general_example_label">Např.: %s</string>
     <string name="upgrade_capod_label">Upgradovat CAPod</string>
     <string name="upgrade_capod_description">Získat další funkce a podpořit vývojáře.</string>
-    <string name="upgrade_benefit_themes">Přizpůsobení motivu</string>
-    <string name="upgrade_benefit_autoplay">Automatické přehrávání a pozastavení</string>
-    <string name="upgrade_benefit_popups">Vyskakovací okno při otevření a připojení</string>
-    <string name="upgrade_benefit_widgets">Widgety domovské obrazovky</string>
-    <string name="upgrade_benefit_device_settings">Pokročilá nastavení zařízení</string>
-    <string name="upgrade_benefit_device_controls">Ovládací prvky zařízení &#8212; šum, okolní hluk a další</string>
-    <string name="upgrade_benefit_support">Podpořit vývojáře</string>
-    <string name="upgrade_benefit_disclaimer">Dostupnost funkcí závisí na vašich sluchátkách a zařízení.</string>
     <string name="settings_monitor_connected_notification_label">Dodatečné oznámení</string>
     <string name="settings_monitor_connected_notification_description">Zobrazí druhé oznámení, které se objeví pouze při připojení zařízení. Když je tato možnost zapnutá, můžeš skrýt trvalé oznámení „Žádná zařízení“: v nastavení oznámení systému Android pro CAPod vypni kategorii „Stav zařízení“.</string>
     <string name="settings_keep_notification_after_disconnect_label">Uchovat oznámení po odpojení</string>

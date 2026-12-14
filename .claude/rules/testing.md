@@ -3,7 +3,6 @@ description: Unit test conventions — JUnit 5, kotest assertions, mockk, BaseTe
 paths:
   - "app/src/test/**"
   - "app/src/testFoss/**"
-  - "app/src/testGplay/**"
   - "app/build.gradle.kts"
   - "buildSrc/src/main/java/Dependencies.kt"
 ---
@@ -43,12 +42,10 @@ Each task compiles and runs only its own flavor — running the wrong one silent
 
 | Test location | Task |
 |---|---|
-| `app/src/test/` (shared) | either; run both before pushing |
+| `app/src/test/` (shared) | `./gradlew testFossDebugUnitTest` |
 | `app/src/testFoss/` | `./gradlew testFossDebugUnitTest` |
-| `app/src/testGplay/` | `./gradlew testGplayDebugUnitTest` |
 
-CI runs both. Flavor-specific tests are for code that only exists in that flavor — billing in
-`gplay`, the sponsor-based upgrade flow in `foss`.
+Flavor-specific tests are for code that only exists in the `foss` source set.
 
 ## Helpers that already exist
 
@@ -67,7 +64,7 @@ every { someSetting.flow } returns flowOf(value)   // covers .value() reads
 coVerify { someSetting.update(any()) }             // verifies .value(x) writes
 ```
 
-`UpgradeRepoGplayTest` uses this shape. Prefer `FakeDataStoreValue` when you need reads and writes to
+Prefer `FakeDataStoreValue` when you need reads and writes to
 actually round-trip.
 
 ## Reading ViewModel state
